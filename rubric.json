@@ -1,0 +1,26 @@
+{
+  "threshold": 80,
+  "max_rounds": 3,
+  "checks": [
+    {
+      "id": "schema_conformance",
+      "weight": 30,
+      "description": "Required fields present (record_id, timestamp, metric_value, status)"
+    },
+    {
+      "id": "payload_format",
+      "weight": 25,
+      "description": "Timestamp conforms to ISO 8601 UTC format (YYYY-MM-DDTHH:MM:SSZ)"
+    },
+    {
+      "id": "value_bounds",
+      "weight": 25,
+      "description": "Numeric metric values bounded within normalized range [0.0, 1000.0]"
+    },
+    {
+      "id": "sanitization",
+      "weight": 20,
+      "description": "String attributes trimmed and status upper-cased (PENDING, ACTIVE, COMPLETED, ARCHIVED)"
+    }
+  ]
+}
