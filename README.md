@@ -60,6 +60,25 @@ The engine evaluates incoming data payloads against an explicit scoring rubric (
 }
 ```
 
+## Risk-Layered Test Selector
+
+`trimium.select_test_layers` assigns each code or contract change to the cheapest effective automation layer across **`data`**, **`service`**, **`api`**, and **`ui`**, generates the matching test artifact type (`dataset_fixture`, `domain_spec`, `contract_suite`, `e2e_journey`), and applies deterministic guardrails around optional offline `AiTriageAdvisor` maintenance suggestions (no hidden network calls or secrets).
+
+### Example
+
+```python
+from trimium import ChangeRisk, select_test_layers
+
+plan = select_test_layers([
+    ChangeRisk("CHG-1", "schema", "critical", blast_radius=3),
+    ChangeRisk("CHG-2", "business_rule", "high", current_layer="ui"),
+    ChangeRisk("CHG-3", "workflow", "medium", flakiness=0.75, user_visible=True),
+])
+print(plan.layer_counts, plan.time_saved_seconds)
+```
+
+**Limits:** Uses static deterministic heuristics (`flakiness >= 0.70`, visibility, domain mapping) and an explicit in-process advisor interface; it does not discover tests from the filesystem or execute test runners directly.
+
 ## Running Tests
 
 ```bash
