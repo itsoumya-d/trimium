@@ -1,0 +1,29 @@
+[
+  {
+    "change_id": "CHG-1",
+    "domain": "schema",
+    "severity": "critical",
+    "blast_radius": 3,
+    "flakiness": 0.0,
+    "user_visible": false,
+    "current_layer": null
+  },
+  {
+    "change_id": "CHG-2",
+    "domain": "business_rule",
+    "severity": "high",
+    "blast_radius": 1,
+    "flakiness": 0.0,
+    "user_visible": false,
+    "current_layer": "ui"
+  },
+  {
+    "change_id": "CHG-3",
+    "domain": "workflow",
+    "severity": "medium",
+    "blast_radius": 1,
+    "flakiness": 0.75,
+    "user_visible": true,
+    "current_layer": null
+  }
+]
