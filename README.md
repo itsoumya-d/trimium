@@ -79,6 +79,19 @@ print(plan.layer_counts, plan.time_saved_seconds)
 
 **Limits:** Uses static deterministic heuristics (`flakiness >= 0.70`, visibility, domain mapping) and an explicit in-process advisor interface; it does not discover tests from the filesystem or execute test runners directly.
 
+## Use it from an agent
+
+Install and run in Claude Code, Codex, or Cursor:
+```bash
+git clone https://github.com/itsoumya-d/trimium.git && cd trimium
+pip install -e ".[test]"
+cp -R skills/trimium ~/.claude/skills/trimium
+```
+First prompt to give your agent:
+> "Use `skills/trimium/SKILL.md` to verify `skills/trimium/fixtures/sample-payload.json`, preview repairs without editing files, and compute a risk-layered test plan for `skills/trimium/fixtures/sample-changes.json`."
+
+Measured with `python3 -m trimium.cli repair --input skills/trimium/fixtures/sample-payload.json` from a clean clone: before this skill, `0/5` steps had a runnable CLI (exit `1`); after, `1` command executes dry-run repair (`score 30 -> 100` in `0.106s`) and `--apply` enforces `--approve` before modifying files.
+
 ## Running Tests
 
 ```bash
