@@ -1,0 +1,6257 @@
+{
+  "version": "1.0",
+  "payloads": [
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0000",
+        "timestamp": "2026-12-01T10:15:00Z",
+        "metric_value": 611.06,
+        "status": "PENDING"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0001",
+        "timestamp": "2026-12-02T10:15:00Z",
+        "metric_value": 33.51,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0002",
+        "timestamp": "2026-12-03T10:15:00Z",
+        "metric_value": 268.53,
+        "status": "COMPLETED"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0003",
+        "timestamp": "2026-12-04T10:15:00Z",
+        "metric_value": 219.82,
+        "status": "ARCHIVED"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0004",
+        "timestamp": "2026-12-05T10:15:00Z",
+        "metric_value": 702.28,
+        "status": "PENDING"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0005",
+        "timestamp": "2026-12-06T10:15:00Z",
+        "metric_value": 646.1,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0006",
+        "timestamp": "2026-12-07T10:15:00Z",
+        "metric_value": 848.65,
+        "status": "COMPLETED"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0007",
+        "timestamp": "2026-12-08T10:15:00Z",
+        "metric_value": 91.72,
+        "status": "ARCHIVED"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0008",
+        "timestamp": "2026-12-09T10:15:00Z",
+        "metric_value": 406.61,
+        "status": "PENDING"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0009",
+        "timestamp": "2026-12-10T10:15:00Z",
+        "metric_value": 38.01,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0010",
+        "timestamp": "2026-12-11T10:15:00Z",
+        "metric_value": 215.52,
+        "status": "COMPLETED"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0011",
+        "timestamp": "2026-12-12T10:15:00Z",
+        "metric_value": 485.03,
+        "status": "ARCHIVED"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0012",
+        "timestamp": "2026-12-13T10:15:00Z",
+        "metric_value": 34.94,
+        "status": "PENDING"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0013",
+        "timestamp": "2026-12-14T10:15:00Z",
+        "metric_value": 196.91,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0014",
+        "timestamp": "2026-12-15T10:15:00Z",
+        "metric_value": 620.89,
+        "status": "COMPLETED"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0015",
+        "timestamp": "2026-12-16T10:15:00Z",
+        "metric_value": 522.24,
+        "status": "ARCHIVED"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0016",
+        "timestamp": "2026-12-17T10:15:00Z",
+        "metric_value": 217.21,
+        "status": "PENDING"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0017",
+        "timestamp": "2026-12-18T10:15:00Z",
+        "metric_value": 563.91,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0018",
+        "timestamp": "2026-12-19T10:15:00Z",
+        "metric_value": 770.86,
+        "status": "COMPLETED"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0019",
+        "timestamp": "2026-12-20T10:15:00Z",
+        "metric_value": 16.11,
+        "status": "ARCHIVED"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0020",
+        "timestamp": "2026-12-21T10:15:00Z",
+        "metric_value": 767.47,
+        "status": "PENDING"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0021",
+        "timestamp": "2026-12-22T10:15:00Z",
+        "metric_value": 666.25,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0022",
+        "timestamp": "2026-12-23T10:15:00Z",
+        "metric_value": 329.84,
+        "status": "COMPLETED"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0023",
+        "timestamp": "2026-12-24T10:15:00Z",
+        "metric_value": 156.15,
+        "status": "ARCHIVED"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0024",
+        "timestamp": "2026-12-25T10:15:00Z",
+        "metric_value": 909.78,
+        "status": "PENDING"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0025",
+        "timestamp": "2026-12-26T10:15:00Z",
+        "metric_value": 326.4,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0026",
+        "timestamp": "2026-12-27T10:15:00Z",
+        "metric_value": 97.18,
+        "status": "COMPLETED"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0027",
+        "timestamp": "2026-12-28T10:15:00Z",
+        "metric_value": 100.91,
+        "status": "ARCHIVED"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0028",
+        "timestamp": "2026-12-01T10:15:00Z",
+        "metric_value": 806.64,
+        "status": "PENDING"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0029",
+        "timestamp": "2026-12-02T10:15:00Z",
+        "metric_value": 577.5,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0030",
+        "timestamp": "2026-12-03T10:15:00Z",
+        "metric_value": 768.7,
+        "status": "COMPLETED"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0031",
+        "timestamp": "2026-12-04T10:15:00Z",
+        "metric_value": 695.95,
+        "status": "ARCHIVED"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0032",
+        "timestamp": "2026-12-05T10:15:00Z",
+        "metric_value": 514.05,
+        "status": "PENDING"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0033",
+        "timestamp": "2026-12-06T10:15:00Z",
+        "metric_value": 924.73,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0034",
+        "timestamp": "2026-12-07T10:15:00Z",
+        "metric_value": 365.82,
+        "status": "COMPLETED"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0035",
+        "timestamp": "2026-12-08T10:15:00Z",
+        "metric_value": 528.92,
+        "status": "ARCHIVED"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0036",
+        "timestamp": "2026-12-09T10:15:00Z",
+        "metric_value": 789.64,
+        "status": "PENDING"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0037",
+        "timestamp": "2026-12-10T10:15:00Z",
+        "metric_value": 591.41,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0038",
+        "timestamp": "2026-12-11T10:15:00Z",
+        "metric_value": 820.0,
+        "status": "COMPLETED"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0039",
+        "timestamp": "2026-12-12T10:15:00Z",
+        "metric_value": 552.71,
+        "status": "ARCHIVED"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0040",
+        "timestamp": "2026-12-13T10:15:00Z",
+        "metric_value": 672.3,
+        "status": "PENDING"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0041",
+        "timestamp": "2026-12-14T10:15:00Z",
+        "metric_value": 53.07,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0042",
+        "timestamp": "2026-12-15T10:15:00Z",
+        "metric_value": 224.22,
+        "status": "COMPLETED"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0043",
+        "timestamp": "2026-12-16T10:15:00Z",
+        "metric_value": 282.02,
+        "status": "ARCHIVED"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0044",
+        "timestamp": "2026-12-17T10:15:00Z",
+        "metric_value": 85.0,
+        "status": "PENDING"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0045",
+        "timestamp": "2026-12-18T10:15:00Z",
+        "metric_value": 228.82,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0046",
+        "timestamp": "2026-12-19T10:15:00Z",
+        "metric_value": 104.94,
+        "status": "COMPLETED"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0047",
+        "timestamp": "2026-12-20T10:15:00Z",
+        "metric_value": 271.3,
+        "status": "ARCHIVED"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0048",
+        "timestamp": "2026-12-21T10:15:00Z",
+        "metric_value": 607.54,
+        "status": "PENDING"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0049",
+        "timestamp": "2026-12-22T10:15:00Z",
+        "metric_value": 352.94,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0050",
+        "timestamp": "2026-12-23T10:15:00Z",
+        "metric_value": 357.97,
+        "status": "COMPLETED"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0051",
+        "timestamp": "2026-12-24T10:15:00Z",
+        "metric_value": 206.94,
+        "status": "ARCHIVED"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0052",
+        "timestamp": "2026-12-25T10:15:00Z",
+        "metric_value": 260.96,
+        "status": "PENDING"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0053",
+        "timestamp": "2026-12-26T10:15:00Z",
+        "metric_value": 890.46,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0054",
+        "timestamp": "2026-12-27T10:15:00Z",
+        "metric_value": 619.15,
+        "status": "COMPLETED"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0055",
+        "timestamp": "2026-12-28T10:15:00Z",
+        "metric_value": 582.58,
+        "status": "ARCHIVED"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0056",
+        "timestamp": "2026-12-01T10:15:00Z",
+        "metric_value": 170.87,
+        "status": "PENDING"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0057",
+        "timestamp": "2026-12-02T10:15:00Z",
+        "metric_value": 695.38,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0058",
+        "timestamp": "2026-12-03T10:15:00Z",
+        "metric_value": 163.6,
+        "status": "COMPLETED"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0059",
+        "timestamp": "2026-12-04T10:15:00Z",
+        "metric_value": 366.69,
+        "status": "ARCHIVED"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0060",
+        "timestamp": "2026-12-05T10:15:00Z",
+        "metric_value": 940.15,
+        "status": "PENDING"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0061",
+        "timestamp": "2026-12-06T10:15:00Z",
+        "metric_value": 611.6,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0062",
+        "timestamp": "2026-12-07T10:15:00Z",
+        "metric_value": 533.53,
+        "status": "COMPLETED"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0063",
+        "timestamp": "2026-12-08T10:15:00Z",
+        "metric_value": 653.54,
+        "status": "ARCHIVED"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0064",
+        "timestamp": "2026-12-09T10:15:00Z",
+        "metric_value": 802.28,
+        "status": "PENDING"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0065",
+        "timestamp": "2026-12-10T10:15:00Z",
+        "metric_value": 739.44,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0066",
+        "timestamp": "2026-12-11T10:15:00Z",
+        "metric_value": 225.31,
+        "status": "COMPLETED"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0067",
+        "timestamp": "2026-12-12T10:15:00Z",
+        "metric_value": 40.17,
+        "status": "ARCHIVED"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0068",
+        "timestamp": "2026-12-13T10:15:00Z",
+        "metric_value": 306.53,
+        "status": "PENDING"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0069",
+        "timestamp": "2026-12-14T10:15:00Z",
+        "metric_value": 261.68,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0070",
+        "timestamp": "2026-12-15T10:15:00Z",
+        "metric_value": 208.32,
+        "status": "COMPLETED"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0071",
+        "timestamp": "2026-12-16T10:15:00Z",
+        "metric_value": 896.34,
+        "status": "ARCHIVED"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0072",
+        "timestamp": "2026-12-17T10:15:00Z",
+        "metric_value": 833.79,
+        "status": "PENDING"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0073",
+        "timestamp": "2026-12-18T10:15:00Z",
+        "metric_value": 305.8,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0074",
+        "timestamp": "2026-12-19T10:15:00Z",
+        "metric_value": 626.11,
+        "status": "COMPLETED"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0075",
+        "timestamp": "2026-12-20T10:15:00Z",
+        "metric_value": 381.89,
+        "status": "ARCHIVED"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0076",
+        "timestamp": "2026-12-21T10:15:00Z",
+        "metric_value": 869.67,
+        "status": "PENDING"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0077",
+        "timestamp": "2026-12-22T10:15:00Z",
+        "metric_value": 441.32,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0078",
+        "timestamp": "2026-12-23T10:15:00Z",
+        "metric_value": 258.99,
+        "status": "COMPLETED"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0079",
+        "timestamp": "2026-12-24T10:15:00Z",
+        "metric_value": 241.83,
+        "status": "ARCHIVED"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0080",
+        "timestamp": "2026-12-25T10:15:00Z",
+        "metric_value": 537.69,
+        "status": "PENDING"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0081",
+        "timestamp": "2026-12-26T10:15:00Z",
+        "metric_value": 256.98,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0082",
+        "timestamp": "2026-12-27T10:15:00Z",
+        "metric_value": 559.51,
+        "status": "COMPLETED"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0083",
+        "timestamp": "2026-12-28T10:15:00Z",
+        "metric_value": 853.95,
+        "status": "ARCHIVED"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0084",
+        "timestamp": "2026-12-01T10:15:00Z",
+        "metric_value": 385.44,
+        "status": "PENDING"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0085",
+        "timestamp": "2026-12-02T10:15:00Z",
+        "metric_value": 216.16,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0086",
+        "timestamp": "2026-12-03T10:15:00Z",
+        "metric_value": 947.69,
+        "status": "COMPLETED"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0087",
+        "timestamp": "2026-12-04T10:15:00Z",
+        "metric_value": 488.95,
+        "status": "ARCHIVED"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0088",
+        "timestamp": "2026-12-05T10:15:00Z",
+        "metric_value": 95.45,
+        "status": "PENDING"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0089",
+        "timestamp": "2026-12-06T10:15:00Z",
+        "metric_value": 54.29,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0090",
+        "timestamp": "2026-12-07T10:15:00Z",
+        "metric_value": 113.07,
+        "status": "COMPLETED"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0091",
+        "timestamp": "2026-12-08T10:15:00Z",
+        "metric_value": 599.8,
+        "status": "ARCHIVED"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0092",
+        "timestamp": "2026-12-09T10:15:00Z",
+        "metric_value": 754.55,
+        "status": "PENDING"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0093",
+        "timestamp": "2026-12-10T10:15:00Z",
+        "metric_value": 406.83,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0094",
+        "timestamp": "2026-12-11T10:15:00Z",
+        "metric_value": 69.72,
+        "status": "COMPLETED"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0095",
+        "timestamp": "2026-12-12T10:15:00Z",
+        "metric_value": 368.72,
+        "status": "ARCHIVED"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0096",
+        "timestamp": "2026-12-13T10:15:00Z",
+        "metric_value": 946.35,
+        "status": "PENDING"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0097",
+        "timestamp": "2026-12-14T10:15:00Z",
+        "metric_value": 507.37,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0098",
+        "timestamp": "2026-12-15T10:15:00Z",
+        "metric_value": 922.81,
+        "status": "COMPLETED"
+      }
+    },
+    {
+      "category": "clean",
+      "record": {
+        "record_id": "REC-C-0099",
+        "timestamp": "2026-12-16T10:15:00Z",
+        "metric_value": 819.13,
+        "status": "ARCHIVED"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0000",
+        "timestamp": "2026-12-01",
+        "metric_value": 20.79,
+        "status": "PENDING"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0001",
+        "timestamp": "2026-12-02",
+        "metric_value": 687.48,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0002",
+        "timestamp": "2026-12-03",
+        "metric_value": 650.81,
+        "status": "COMPLETED"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0003",
+        "timestamp": "2026-12-04",
+        "metric_value": 514.75,
+        "status": "ARCHIVED"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0004",
+        "timestamp": "2026-12-05",
+        "metric_value": 260.82,
+        "status": "PENDING"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0005",
+        "timestamp": "2026-12-06",
+        "metric_value": 612.5,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0006",
+        "timestamp": "2026-12-07",
+        "metric_value": 114.86,
+        "status": "COMPLETED"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0007",
+        "timestamp": "2026-12-08",
+        "metric_value": 418.68,
+        "status": "ARCHIVED"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0008",
+        "timestamp": "2026-12-09",
+        "metric_value": 436.5,
+        "status": "PENDING"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0009",
+        "timestamp": "2026-12-10",
+        "metric_value": 906.59,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0010",
+        "timestamp": "2026-12-11",
+        "metric_value": 833.3,
+        "status": "COMPLETED"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0011",
+        "timestamp": "2026-12-12",
+        "metric_value": 257.59,
+        "status": "ARCHIVED"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0012",
+        "timestamp": "2026-12-13",
+        "metric_value": 480.55,
+        "status": "PENDING"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0013",
+        "timestamp": "2026-12-14",
+        "metric_value": 177.93,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0014",
+        "timestamp": "2026-12-15",
+        "metric_value": 867.87,
+        "status": "COMPLETED"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0015",
+        "timestamp": "2026-12-16",
+        "metric_value": 828.29,
+        "status": "ARCHIVED"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0016",
+        "timestamp": "2026-12-17",
+        "metric_value": 290.54,
+        "status": "PENDING"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0017",
+        "timestamp": "2026-12-18",
+        "metric_value": 610.61,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0018",
+        "timestamp": "2026-12-19",
+        "metric_value": 582.43,
+        "status": "COMPLETED"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0019",
+        "timestamp": "2026-12-20",
+        "metric_value": 153.67,
+        "status": "ARCHIVED"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0020",
+        "timestamp": "2026-12-21",
+        "metric_value": 726.76,
+        "status": "PENDING"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0021",
+        "timestamp": "2026-12-22",
+        "metric_value": 517.02,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0022",
+        "timestamp": "2026-12-23",
+        "metric_value": 741.91,
+        "status": "COMPLETED"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0023",
+        "timestamp": "2026-12-24",
+        "metric_value": 508.53,
+        "status": "ARCHIVED"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0024",
+        "timestamp": "2026-12-25",
+        "metric_value": 10.54,
+        "status": "PENDING"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0025",
+        "timestamp": "2026-12-26",
+        "metric_value": 314.71,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0026",
+        "timestamp": "2026-12-27",
+        "metric_value": 28.31,
+        "status": "COMPLETED"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0027",
+        "timestamp": "2026-12-28",
+        "metric_value": 883.35,
+        "status": "ARCHIVED"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0028",
+        "timestamp": "2026-12-01",
+        "metric_value": 836.0,
+        "status": "PENDING"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0029",
+        "timestamp": "2026-12-02",
+        "metric_value": 791.77,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0030",
+        "timestamp": "2026-12-03",
+        "metric_value": 299.06,
+        "status": "COMPLETED"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0031",
+        "timestamp": "2026-12-04",
+        "metric_value": 64.45,
+        "status": "ARCHIVED"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0032",
+        "timestamp": "2026-12-05",
+        "metric_value": 835.33,
+        "status": "PENDING"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0033",
+        "timestamp": "2026-12-06",
+        "metric_value": 900.13,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0034",
+        "timestamp": "2026-12-07",
+        "metric_value": 90.51,
+        "status": "COMPLETED"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0035",
+        "timestamp": "2026-12-08",
+        "metric_value": 466.83,
+        "status": "ARCHIVED"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0036",
+        "timestamp": "2026-12-09",
+        "metric_value": 75.06,
+        "status": "PENDING"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0037",
+        "timestamp": "2026-12-10",
+        "metric_value": 724.97,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0038",
+        "timestamp": "2026-12-11",
+        "metric_value": 729.88,
+        "status": "COMPLETED"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0039",
+        "timestamp": "2026-12-12",
+        "metric_value": 130.69,
+        "status": "ARCHIVED"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0040",
+        "timestamp": "2026-12-13",
+        "metric_value": 456.77,
+        "status": "PENDING"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0041",
+        "timestamp": "2026-12-14",
+        "metric_value": 526.82,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0042",
+        "timestamp": "2026-12-15",
+        "metric_value": 259.15,
+        "status": "COMPLETED"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0043",
+        "timestamp": "2026-12-16",
+        "metric_value": 830.09,
+        "status": "ARCHIVED"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0044",
+        "timestamp": "2026-12-17",
+        "metric_value": 407.75,
+        "status": "PENDING"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0045",
+        "timestamp": "2026-12-18",
+        "metric_value": 209.09,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0046",
+        "timestamp": "2026-12-19",
+        "metric_value": 516.94,
+        "status": "COMPLETED"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0047",
+        "timestamp": "2026-12-20",
+        "metric_value": 696.14,
+        "status": "ARCHIVED"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0048",
+        "timestamp": "2026-12-21",
+        "metric_value": 199.08,
+        "status": "PENDING"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0049",
+        "timestamp": "2026-12-22",
+        "metric_value": 303.01,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0050",
+        "timestamp": "2026-12-23",
+        "metric_value": 945.44,
+        "status": "COMPLETED"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0051",
+        "timestamp": "2026-12-24",
+        "metric_value": 620.89,
+        "status": "ARCHIVED"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0052",
+        "timestamp": "2026-12-25",
+        "metric_value": 421.81,
+        "status": "PENDING"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0053",
+        "timestamp": "2026-12-26",
+        "metric_value": 496.52,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0054",
+        "timestamp": "2026-12-27",
+        "metric_value": 123.74,
+        "status": "COMPLETED"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0055",
+        "timestamp": "2026-12-28",
+        "metric_value": 221.22,
+        "status": "ARCHIVED"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0056",
+        "timestamp": "2026-12-01",
+        "metric_value": 327.8,
+        "status": "PENDING"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0057",
+        "timestamp": "2026-12-02",
+        "metric_value": 563.01,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0058",
+        "timestamp": "2026-12-03",
+        "metric_value": 226.31,
+        "status": "COMPLETED"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0059",
+        "timestamp": "2026-12-04",
+        "metric_value": 217.0,
+        "status": "ARCHIVED"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0060",
+        "timestamp": "2026-12-05",
+        "metric_value": 76.73,
+        "status": "PENDING"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0061",
+        "timestamp": "2026-12-06",
+        "metric_value": 603.24,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0062",
+        "timestamp": "2026-12-07",
+        "metric_value": 225.21,
+        "status": "COMPLETED"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0063",
+        "timestamp": "2026-12-08",
+        "metric_value": 861.09,
+        "status": "ARCHIVED"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0064",
+        "timestamp": "2026-12-09",
+        "metric_value": 818.06,
+        "status": "PENDING"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0065",
+        "timestamp": "2026-12-10",
+        "metric_value": 76.61,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0066",
+        "timestamp": "2026-12-11",
+        "metric_value": 233.72,
+        "status": "COMPLETED"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0067",
+        "timestamp": "2026-12-12",
+        "metric_value": 638.84,
+        "status": "ARCHIVED"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0068",
+        "timestamp": "2026-12-13",
+        "metric_value": 211.38,
+        "status": "PENDING"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0069",
+        "timestamp": "2026-12-14",
+        "metric_value": 134.37,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0070",
+        "timestamp": "2026-12-15",
+        "metric_value": 889.38,
+        "status": "COMPLETED"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0071",
+        "timestamp": "2026-12-16",
+        "metric_value": 546.78,
+        "status": "ARCHIVED"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0072",
+        "timestamp": "2026-12-17",
+        "metric_value": 454.31,
+        "status": "PENDING"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0073",
+        "timestamp": "2026-12-18",
+        "metric_value": 747.54,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0074",
+        "timestamp": "2026-12-19",
+        "metric_value": 769.05,
+        "status": "COMPLETED"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0075",
+        "timestamp": "2026-12-20",
+        "metric_value": 188.99,
+        "status": "ARCHIVED"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0076",
+        "timestamp": "2026-12-21",
+        "metric_value": 101.11,
+        "status": "PENDING"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0077",
+        "timestamp": "2026-12-22",
+        "metric_value": 415.19,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0078",
+        "timestamp": "2026-12-23",
+        "metric_value": 408.16,
+        "status": "COMPLETED"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0079",
+        "timestamp": "2026-12-24",
+        "metric_value": 449.0,
+        "status": "ARCHIVED"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0080",
+        "timestamp": "2026-12-25",
+        "metric_value": 695.33,
+        "status": "PENDING"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0081",
+        "timestamp": "2026-12-26",
+        "metric_value": 642.96,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0082",
+        "timestamp": "2026-12-27",
+        "metric_value": 935.12,
+        "status": "COMPLETED"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0083",
+        "timestamp": "2026-12-28",
+        "metric_value": 102.51,
+        "status": "ARCHIVED"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0084",
+        "timestamp": "2026-12-01",
+        "metric_value": 388.46,
+        "status": "PENDING"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0085",
+        "timestamp": "2026-12-02",
+        "metric_value": 328.94,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0086",
+        "timestamp": "2026-12-03",
+        "metric_value": 819.97,
+        "status": "COMPLETED"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0087",
+        "timestamp": "2026-12-04",
+        "metric_value": 243.74,
+        "status": "ARCHIVED"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0088",
+        "timestamp": "2026-12-05",
+        "metric_value": 188.8,
+        "status": "PENDING"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0089",
+        "timestamp": "2026-12-06",
+        "metric_value": 431.7,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0090",
+        "timestamp": "2026-12-07",
+        "metric_value": 406.57,
+        "status": "COMPLETED"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0091",
+        "timestamp": "2026-12-08",
+        "metric_value": 271.83,
+        "status": "ARCHIVED"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0092",
+        "timestamp": "2026-12-09",
+        "metric_value": 244.82,
+        "status": "PENDING"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0093",
+        "timestamp": "2026-12-10",
+        "metric_value": 877.87,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0094",
+        "timestamp": "2026-12-11",
+        "metric_value": 426.54,
+        "status": "COMPLETED"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0095",
+        "timestamp": "2026-12-12",
+        "metric_value": 819.67,
+        "status": "ARCHIVED"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0096",
+        "timestamp": "2026-12-13",
+        "metric_value": 527.31,
+        "status": "PENDING"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0097",
+        "timestamp": "2026-12-14",
+        "metric_value": 57.55,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0098",
+        "timestamp": "2026-12-15",
+        "metric_value": 949.33,
+        "status": "COMPLETED"
+      }
+    },
+    {
+      "category": "single_defect",
+      "record": {
+        "record_id": "REC-S-0099",
+        "timestamp": "2026-12-16",
+        "metric_value": 795.87,
+        "status": "ARCHIVED"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0000 ",
+        "timestamp": "2026-11-01",
+        "metric_value": 4393.0,
+        "status": " pending "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0001 ",
+        "timestamp": "2026-11-02",
+        "metric_value": 4246.0,
+        "status": " active  "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0002 ",
+        "timestamp": "2026-11-03",
+        "metric_value": 3978.0,
+        "status": "completed"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0003 ",
+        "timestamp": "2026-11-04",
+        "metric_value": 1623.8,
+        "status": "  archived"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0004 ",
+        "timestamp": "2026-11-05",
+        "metric_value": 2725.5,
+        "status": " pending "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0005 ",
+        "timestamp": "2026-11-06",
+        "metric_value": 1787.4,
+        "status": " active  "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0006 ",
+        "timestamp": "2026-11-07",
+        "metric_value": 2433.6,
+        "status": "completed"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0007 ",
+        "timestamp": "2026-11-08",
+        "metric_value": 1252.3,
+        "status": "  archived"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0008 ",
+        "timestamp": "2026-11-09",
+        "metric_value": 2357.5,
+        "status": " pending "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0009 ",
+        "timestamp": "2026-11-10",
+        "metric_value": 4449.3,
+        "status": " active  "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0010 ",
+        "timestamp": "2026-11-11",
+        "metric_value": 1965.0,
+        "status": "completed"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0011 ",
+        "timestamp": "2026-11-12",
+        "metric_value": 3755.0,
+        "status": "  archived"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0012 ",
+        "timestamp": "2026-11-13",
+        "metric_value": 2619.8,
+        "status": " pending "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0013 ",
+        "timestamp": "2026-11-14",
+        "metric_value": 2509.4,
+        "status": " active  "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0014 ",
+        "timestamp": "2026-11-15",
+        "metric_value": 4352.7,
+        "status": "completed"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0015 ",
+        "timestamp": "2026-11-16",
+        "metric_value": 4484.2,
+        "status": "  archived"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0016 ",
+        "timestamp": "2026-11-17",
+        "metric_value": 2967.4,
+        "status": " pending "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0017 ",
+        "timestamp": "2026-11-18",
+        "metric_value": 3528.5,
+        "status": " active  "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0018 ",
+        "timestamp": "2026-11-19",
+        "metric_value": 1584.0,
+        "status": "completed"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0019 ",
+        "timestamp": "2026-11-20",
+        "metric_value": 2073.6,
+        "status": "  archived"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0020 ",
+        "timestamp": "2026-11-21",
+        "metric_value": 4392.0,
+        "status": " pending "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0021 ",
+        "timestamp": "2026-11-22",
+        "metric_value": 3048.2,
+        "status": " active  "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0022 ",
+        "timestamp": "2026-11-23",
+        "metric_value": 2920.6,
+        "status": "completed"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0023 ",
+        "timestamp": "2026-11-24",
+        "metric_value": 3630.5,
+        "status": "  archived"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0024 ",
+        "timestamp": "2026-11-25",
+        "metric_value": 1247.2,
+        "status": " pending "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0025 ",
+        "timestamp": "2026-11-26",
+        "metric_value": 3065.4,
+        "status": " active  "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0026 ",
+        "timestamp": "2026-11-27",
+        "metric_value": 2784.8,
+        "status": "completed"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0027 ",
+        "timestamp": "2026-11-28",
+        "metric_value": 3991.9,
+        "status": "  archived"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0028 ",
+        "timestamp": "2026-11-01",
+        "metric_value": 1593.1,
+        "status": " pending "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0029 ",
+        "timestamp": "2026-11-02",
+        "metric_value": 4364.7,
+        "status": " active  "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0030 ",
+        "timestamp": "2026-11-03",
+        "metric_value": 1326.4,
+        "status": "completed"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0031 ",
+        "timestamp": "2026-11-04",
+        "metric_value": 1691.1,
+        "status": "  archived"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0032 ",
+        "timestamp": "2026-11-05",
+        "metric_value": 3102.9,
+        "status": " pending "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0033 ",
+        "timestamp": "2026-11-06",
+        "metric_value": 3379.5,
+        "status": " active  "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0034 ",
+        "timestamp": "2026-11-07",
+        "metric_value": 1861.5,
+        "status": "completed"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0035 ",
+        "timestamp": "2026-11-08",
+        "metric_value": 1463.6,
+        "status": "  archived"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0036 ",
+        "timestamp": "2026-11-09",
+        "metric_value": 4121.5,
+        "status": " pending "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0037 ",
+        "timestamp": "2026-11-10",
+        "metric_value": 1899.4,
+        "status": " active  "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0038 ",
+        "timestamp": "2026-11-11",
+        "metric_value": 3101.1,
+        "status": "completed"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0039 ",
+        "timestamp": "2026-11-12",
+        "metric_value": 3186.9,
+        "status": "  archived"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0040 ",
+        "timestamp": "2026-11-13",
+        "metric_value": 2496.3,
+        "status": " pending "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0041 ",
+        "timestamp": "2026-11-14",
+        "metric_value": 3063.7,
+        "status": " active  "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0042 ",
+        "timestamp": "2026-11-15",
+        "metric_value": 2853.6,
+        "status": "completed"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0043 ",
+        "timestamp": "2026-11-16",
+        "metric_value": 4274.7,
+        "status": "  archived"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0044 ",
+        "timestamp": "2026-11-17",
+        "metric_value": 1754.7,
+        "status": " pending "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0045 ",
+        "timestamp": "2026-11-18",
+        "metric_value": 3520.9,
+        "status": " active  "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0046 ",
+        "timestamp": "2026-11-19",
+        "metric_value": 1873.5,
+        "status": "completed"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0047 ",
+        "timestamp": "2026-11-20",
+        "metric_value": 2415.5,
+        "status": "  archived"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0048 ",
+        "timestamp": "2026-11-21",
+        "metric_value": 3367.3,
+        "status": " pending "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0049 ",
+        "timestamp": "2026-11-22",
+        "metric_value": 2085.0,
+        "status": " active  "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0050 ",
+        "timestamp": "2026-11-23",
+        "metric_value": 2140.8,
+        "status": "completed"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0051 ",
+        "timestamp": "2026-11-24",
+        "metric_value": 3643.9,
+        "status": "  archived"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0052 ",
+        "timestamp": "2026-11-25",
+        "metric_value": 1300.3,
+        "status": " pending "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0053 ",
+        "timestamp": "2026-11-26",
+        "metric_value": 2631.1,
+        "status": " active  "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0054 ",
+        "timestamp": "2026-11-27",
+        "metric_value": 4494.7,
+        "status": "completed"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0055 ",
+        "timestamp": "2026-11-28",
+        "metric_value": 4486.5,
+        "status": "  archived"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0056 ",
+        "timestamp": "2026-11-01",
+        "metric_value": 1302.7,
+        "status": " pending "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0057 ",
+        "timestamp": "2026-11-02",
+        "metric_value": 1785.4,
+        "status": " active  "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0058 ",
+        "timestamp": "2026-11-03",
+        "metric_value": 1964.9,
+        "status": "completed"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0059 ",
+        "timestamp": "2026-11-04",
+        "metric_value": 4269.7,
+        "status": "  archived"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0060 ",
+        "timestamp": "2026-11-05",
+        "metric_value": 4089.0,
+        "status": " pending "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0061 ",
+        "timestamp": "2026-11-06",
+        "metric_value": 4083.5,
+        "status": " active  "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0062 ",
+        "timestamp": "2026-11-07",
+        "metric_value": 2324.9,
+        "status": "completed"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0063 ",
+        "timestamp": "2026-11-08",
+        "metric_value": 1594.2,
+        "status": "  archived"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0064 ",
+        "timestamp": "2026-11-09",
+        "metric_value": 3926.4,
+        "status": " pending "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0065 ",
+        "timestamp": "2026-11-10",
+        "metric_value": 3477.2,
+        "status": " active  "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0066 ",
+        "timestamp": "2026-11-11",
+        "metric_value": 3160.3,
+        "status": "completed"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0067 ",
+        "timestamp": "2026-11-12",
+        "metric_value": 4456.0,
+        "status": "  archived"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0068 ",
+        "timestamp": "2026-11-13",
+        "metric_value": 3306.2,
+        "status": " pending "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0069 ",
+        "timestamp": "2026-11-14",
+        "metric_value": 1077.0,
+        "status": " active  "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0070 ",
+        "timestamp": "2026-11-15",
+        "metric_value": 3869.0,
+        "status": "completed"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0071 ",
+        "timestamp": "2026-11-16",
+        "metric_value": 2082.9,
+        "status": "  archived"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0072 ",
+        "timestamp": "2026-11-17",
+        "metric_value": 3338.7,
+        "status": " pending "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0073 ",
+        "timestamp": "2026-11-18",
+        "metric_value": 4289.3,
+        "status": " active  "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0074 ",
+        "timestamp": "2026-11-19",
+        "metric_value": 1513.3,
+        "status": "completed"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0075 ",
+        "timestamp": "2026-11-20",
+        "metric_value": 1448.2,
+        "status": "  archived"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0076 ",
+        "timestamp": "2026-11-21",
+        "metric_value": 1419.3,
+        "status": " pending "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0077 ",
+        "timestamp": "2026-11-22",
+        "metric_value": 2958.6,
+        "status": " active  "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0078 ",
+        "timestamp": "2026-11-23",
+        "metric_value": 1989.6,
+        "status": "completed"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0079 ",
+        "timestamp": "2026-11-24",
+        "metric_value": 3136.7,
+        "status": "  archived"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0080 ",
+        "timestamp": "2026-11-25",
+        "metric_value": 3525.8,
+        "status": " pending "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0081 ",
+        "timestamp": "2026-11-26",
+        "metric_value": 1752.4,
+        "status": " active  "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0082 ",
+        "timestamp": "2026-11-27",
+        "metric_value": 3238.1,
+        "status": "completed"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0083 ",
+        "timestamp": "2026-11-28",
+        "metric_value": 1960.7,
+        "status": "  archived"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0084 ",
+        "timestamp": "2026-11-01",
+        "metric_value": 2735.4,
+        "status": " pending "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0085 ",
+        "timestamp": "2026-11-02",
+        "metric_value": 4173.4,
+        "status": " active  "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0086 ",
+        "timestamp": "2026-11-03",
+        "metric_value": 3969.1,
+        "status": "completed"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0087 ",
+        "timestamp": "2026-11-04",
+        "metric_value": 1368.4,
+        "status": "  archived"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0088 ",
+        "timestamp": "2026-11-05",
+        "metric_value": 2511.3,
+        "status": " pending "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0089 ",
+        "timestamp": "2026-11-06",
+        "metric_value": 2004.5,
+        "status": " active  "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0090 ",
+        "timestamp": "2026-11-07",
+        "metric_value": 1062.2,
+        "status": "completed"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0091 ",
+        "timestamp": "2026-11-08",
+        "metric_value": 3710.4,
+        "status": "  archived"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0092 ",
+        "timestamp": "2026-11-09",
+        "metric_value": 3248.0,
+        "status": " pending "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0093 ",
+        "timestamp": "2026-11-10",
+        "metric_value": 1953.7,
+        "status": " active  "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0094 ",
+        "timestamp": "2026-11-11",
+        "metric_value": 3607.2,
+        "status": "completed"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0095 ",
+        "timestamp": "2026-11-12",
+        "metric_value": 2953.3,
+        "status": "  archived"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0096 ",
+        "timestamp": "2026-11-13",
+        "metric_value": 2525.5,
+        "status": " pending "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0097 ",
+        "timestamp": "2026-11-14",
+        "metric_value": 1083.4,
+        "status": " active  "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0098 ",
+        "timestamp": "2026-11-15",
+        "metric_value": 1309.6,
+        "status": "completed"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0099 ",
+        "timestamp": "2026-11-16",
+        "metric_value": 4096.7,
+        "status": "  archived"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0100 ",
+        "timestamp": "2026-11-17",
+        "metric_value": 4168.6,
+        "status": " pending "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0101 ",
+        "timestamp": "2026-11-18",
+        "metric_value": 2932.3,
+        "status": " active  "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0102 ",
+        "timestamp": "2026-11-19",
+        "metric_value": 3929.4,
+        "status": "completed"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0103 ",
+        "timestamp": "2026-11-20",
+        "metric_value": 3059.7,
+        "status": "  archived"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0104 ",
+        "timestamp": "2026-11-21",
+        "metric_value": 1560.9,
+        "status": " pending "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0105 ",
+        "timestamp": "2026-11-22",
+        "metric_value": 1489.7,
+        "status": " active  "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0106 ",
+        "timestamp": "2026-11-23",
+        "metric_value": 2113.5,
+        "status": "completed"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0107 ",
+        "timestamp": "2026-11-24",
+        "metric_value": 4151.5,
+        "status": "  archived"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0108 ",
+        "timestamp": "2026-11-25",
+        "metric_value": 3796.6,
+        "status": " pending "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0109 ",
+        "timestamp": "2026-11-26",
+        "metric_value": 4019.4,
+        "status": " active  "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0110 ",
+        "timestamp": "2026-11-27",
+        "metric_value": 4151.3,
+        "status": "completed"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0111 ",
+        "timestamp": "2026-11-28",
+        "metric_value": 1774.8,
+        "status": "  archived"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0112 ",
+        "timestamp": "2026-11-01",
+        "metric_value": 1910.9,
+        "status": " pending "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0113 ",
+        "timestamp": "2026-11-02",
+        "metric_value": 1404.6,
+        "status": " active  "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0114 ",
+        "timestamp": "2026-11-03",
+        "metric_value": 3741.4,
+        "status": "completed"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0115 ",
+        "timestamp": "2026-11-04",
+        "metric_value": 4100.3,
+        "status": "  archived"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0116 ",
+        "timestamp": "2026-11-05",
+        "metric_value": 2452.0,
+        "status": " pending "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0117 ",
+        "timestamp": "2026-11-06",
+        "metric_value": 3191.3,
+        "status": " active  "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0118 ",
+        "timestamp": "2026-11-07",
+        "metric_value": 1583.2,
+        "status": "completed"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0119 ",
+        "timestamp": "2026-11-08",
+        "metric_value": 4258.1,
+        "status": "  archived"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0120 ",
+        "timestamp": "2026-11-09",
+        "metric_value": 4032.9,
+        "status": " pending "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0121 ",
+        "timestamp": "2026-11-10",
+        "metric_value": 4417.9,
+        "status": " active  "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0122 ",
+        "timestamp": "2026-11-11",
+        "metric_value": 3847.2,
+        "status": "completed"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0123 ",
+        "timestamp": "2026-11-12",
+        "metric_value": 4090.9,
+        "status": "  archived"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0124 ",
+        "timestamp": "2026-11-13",
+        "metric_value": 1135.5,
+        "status": " pending "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0125 ",
+        "timestamp": "2026-11-14",
+        "metric_value": 3591.1,
+        "status": " active  "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0126 ",
+        "timestamp": "2026-11-15",
+        "metric_value": 2196.0,
+        "status": "completed"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0127 ",
+        "timestamp": "2026-11-16",
+        "metric_value": 4261.3,
+        "status": "  archived"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0128 ",
+        "timestamp": "2026-11-17",
+        "metric_value": 3817.7,
+        "status": " pending "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0129 ",
+        "timestamp": "2026-11-18",
+        "metric_value": 4031.0,
+        "status": " active  "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0130 ",
+        "timestamp": "2026-11-19",
+        "metric_value": 3847.1,
+        "status": "completed"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0131 ",
+        "timestamp": "2026-11-20",
+        "metric_value": 1970.5,
+        "status": "  archived"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0132 ",
+        "timestamp": "2026-11-21",
+        "metric_value": 3766.4,
+        "status": " pending "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0133 ",
+        "timestamp": "2026-11-22",
+        "metric_value": 1422.9,
+        "status": " active  "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0134 ",
+        "timestamp": "2026-11-23",
+        "metric_value": 4059.0,
+        "status": "completed"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0135 ",
+        "timestamp": "2026-11-24",
+        "metric_value": 4012.1,
+        "status": "  archived"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0136 ",
+        "timestamp": "2026-11-25",
+        "metric_value": 1817.4,
+        "status": " pending "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0137 ",
+        "timestamp": "2026-11-26",
+        "metric_value": 3867.2,
+        "status": " active  "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0138 ",
+        "timestamp": "2026-11-27",
+        "metric_value": 2638.0,
+        "status": "completed"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0139 ",
+        "timestamp": "2026-11-28",
+        "metric_value": 2102.9,
+        "status": "  archived"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0140 ",
+        "timestamp": "2026-11-01",
+        "metric_value": 3793.9,
+        "status": " pending "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0141 ",
+        "timestamp": "2026-11-02",
+        "metric_value": 1835.2,
+        "status": " active  "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0142 ",
+        "timestamp": "2026-11-03",
+        "metric_value": 1131.6,
+        "status": "completed"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0143 ",
+        "timestamp": "2026-11-04",
+        "metric_value": 1716.3,
+        "status": "  archived"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0144 ",
+        "timestamp": "2026-11-05",
+        "metric_value": 2182.5,
+        "status": " pending "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0145 ",
+        "timestamp": "2026-11-06",
+        "metric_value": 4032.0,
+        "status": " active  "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0146 ",
+        "timestamp": "2026-11-07",
+        "metric_value": 4385.8,
+        "status": "completed"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0147 ",
+        "timestamp": "2026-11-08",
+        "metric_value": 2013.0,
+        "status": "  archived"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0148 ",
+        "timestamp": "2026-11-09",
+        "metric_value": 3263.1,
+        "status": " pending "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0149 ",
+        "timestamp": "2026-11-10",
+        "metric_value": 2428.9,
+        "status": " active  "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0150 ",
+        "timestamp": "2026-11-11",
+        "metric_value": 4435.0,
+        "status": "completed"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0151 ",
+        "timestamp": "2026-11-12",
+        "metric_value": 2899.9,
+        "status": "  archived"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0152 ",
+        "timestamp": "2026-11-13",
+        "metric_value": 4290.4,
+        "status": " pending "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0153 ",
+        "timestamp": "2026-11-14",
+        "metric_value": 1447.9,
+        "status": " active  "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0154 ",
+        "timestamp": "2026-11-15",
+        "metric_value": 4397.9,
+        "status": "completed"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0155 ",
+        "timestamp": "2026-11-16",
+        "metric_value": 1666.1,
+        "status": "  archived"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0156 ",
+        "timestamp": "2026-11-17",
+        "metric_value": 4370.7,
+        "status": " pending "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0157 ",
+        "timestamp": "2026-11-18",
+        "metric_value": 1965.9,
+        "status": " active  "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0158 ",
+        "timestamp": "2026-11-19",
+        "metric_value": 1424.0,
+        "status": "completed"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0159 ",
+        "timestamp": "2026-11-20",
+        "metric_value": 2549.2,
+        "status": "  archived"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0160 ",
+        "timestamp": "2026-11-21",
+        "metric_value": 3563.5,
+        "status": " pending "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0161 ",
+        "timestamp": "2026-11-22",
+        "metric_value": 2132.2,
+        "status": " active  "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0162 ",
+        "timestamp": "2026-11-23",
+        "metric_value": 3141.4,
+        "status": "completed"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0163 ",
+        "timestamp": "2026-11-24",
+        "metric_value": 2814.4,
+        "status": "  archived"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0164 ",
+        "timestamp": "2026-11-25",
+        "metric_value": 2378.9,
+        "status": " pending "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0165 ",
+        "timestamp": "2026-11-26",
+        "metric_value": 3039.2,
+        "status": " active  "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0166 ",
+        "timestamp": "2026-11-27",
+        "metric_value": 1928.8,
+        "status": "completed"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0167 ",
+        "timestamp": "2026-11-28",
+        "metric_value": 3495.3,
+        "status": "  archived"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0168 ",
+        "timestamp": "2026-11-01",
+        "metric_value": 1055.8,
+        "status": " pending "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0169 ",
+        "timestamp": "2026-11-02",
+        "metric_value": 4243.2,
+        "status": " active  "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0170 ",
+        "timestamp": "2026-11-03",
+        "metric_value": 2907.7,
+        "status": "completed"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0171 ",
+        "timestamp": "2026-11-04",
+        "metric_value": 3532.0,
+        "status": "  archived"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0172 ",
+        "timestamp": "2026-11-05",
+        "metric_value": 3609.7,
+        "status": " pending "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0173 ",
+        "timestamp": "2026-11-06",
+        "metric_value": 3363.7,
+        "status": " active  "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0174 ",
+        "timestamp": "2026-11-07",
+        "metric_value": 2306.6,
+        "status": "completed"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0175 ",
+        "timestamp": "2026-11-08",
+        "metric_value": 1291.4,
+        "status": "  archived"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0176 ",
+        "timestamp": "2026-11-09",
+        "metric_value": 3341.6,
+        "status": " pending "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0177 ",
+        "timestamp": "2026-11-10",
+        "metric_value": 2189.2,
+        "status": " active  "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0178 ",
+        "timestamp": "2026-11-11",
+        "metric_value": 2133.0,
+        "status": "completed"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0179 ",
+        "timestamp": "2026-11-12",
+        "metric_value": 3975.7,
+        "status": "  archived"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0180 ",
+        "timestamp": "2026-11-13",
+        "metric_value": 3533.2,
+        "status": " pending "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0181 ",
+        "timestamp": "2026-11-14",
+        "metric_value": 2086.1,
+        "status": " active  "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0182 ",
+        "timestamp": "2026-11-15",
+        "metric_value": 2117.0,
+        "status": "completed"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0183 ",
+        "timestamp": "2026-11-16",
+        "metric_value": 2459.0,
+        "status": "  archived"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0184 ",
+        "timestamp": "2026-11-17",
+        "metric_value": 2438.3,
+        "status": " pending "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0185 ",
+        "timestamp": "2026-11-18",
+        "metric_value": 2070.0,
+        "status": " active  "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0186 ",
+        "timestamp": "2026-11-19",
+        "metric_value": 1489.1,
+        "status": "completed"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0187 ",
+        "timestamp": "2026-11-20",
+        "metric_value": 2500.5,
+        "status": "  archived"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0188 ",
+        "timestamp": "2026-11-21",
+        "metric_value": 4294.3,
+        "status": " pending "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0189 ",
+        "timestamp": "2026-11-22",
+        "metric_value": 3386.7,
+        "status": " active  "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0190 ",
+        "timestamp": "2026-11-23",
+        "metric_value": 4164.7,
+        "status": "completed"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0191 ",
+        "timestamp": "2026-11-24",
+        "metric_value": 3173.5,
+        "status": "  archived"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0192 ",
+        "timestamp": "2026-11-25",
+        "metric_value": 2088.3,
+        "status": " pending "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0193 ",
+        "timestamp": "2026-11-26",
+        "metric_value": 2940.4,
+        "status": " active  "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0194 ",
+        "timestamp": "2026-11-27",
+        "metric_value": 1051.4,
+        "status": "completed"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0195 ",
+        "timestamp": "2026-11-28",
+        "metric_value": 2039.9,
+        "status": "  archived"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0196 ",
+        "timestamp": "2026-11-01",
+        "metric_value": 2533.1,
+        "status": " pending "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0197 ",
+        "timestamp": "2026-11-02",
+        "metric_value": 3050.9,
+        "status": " active  "
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0198 ",
+        "timestamp": "2026-11-03",
+        "metric_value": 3308.7,
+        "status": "completed"
+      }
+    },
+    {
+      "category": "multi_defect",
+      "record": {
+        "record_id": "  REC-M-0199 ",
+        "timestamp": "2026-11-04",
+        "metric_value": 2654.2,
+        "status": "  archived"
+      }
+    },
+    {
+      "category": "out_of_bounds",
+      "record": {
+        "record_id": "REC-B-0000",
+        "timestamp": "2026-12-01T00:00:00Z",
+        "metric_value": -221.6,
+        "status": "INVALID_STATE"
+      }
+    },
+    {
+      "category": "out_of_bounds",
+      "record": {
+        "record_id": "REC-B-0001",
+        "timestamp": "2026-12-02T00:00:00Z",
+        "metric_value": 3001.7,
+        "status": "  active "
+      }
+    },
+    {
+      "category": "out_of_bounds",
+      "record": {
+        "record_id": "REC-B-0002",
+        "timestamp": "2026-12-03T00:00:00Z",
+        "metric_value": -237.1,
+        "status": "  active "
+      }
+    },
+    {
+      "category": "out_of_bounds",
+      "record": {
+        "record_id": "REC-B-0003",
+        "timestamp": "2026-12-04T00:00:00Z",
+        "metric_value": 9119.6,
+        "status": "INVALID_STATE"
+      }
+    },
+    {
+      "category": "out_of_bounds",
+      "record": {
+        "record_id": "REC-B-0004",
+        "timestamp": "2026-12-05T00:00:00Z",
+        "metric_value": -398.2,
+        "status": "  active "
+      }
+    },
+    {
+      "category": "out_of_bounds",
+      "record": {
+        "record_id": "REC-B-0005",
+        "timestamp": "2026-12-06T00:00:00Z",
+        "metric_value": 2610.1,
+        "status": "  active "
+      }
+    },
+    {
+      "category": "out_of_bounds",
+      "record": {
+        "record_id": "REC-B-0006",
+        "timestamp": "2026-12-07T00:00:00Z",
+        "metric_value": -43.3,
+        "status": "INVALID_STATE"
+      }
+    },
+    {
+      "category": "out_of_bounds",
+      "record": {
+        "record_id": "REC-B-0007",
+        "timestamp": "2026-12-08T00:00:00Z",
+        "metric_value": 5687.0,
+        "status": "  active "
+      }
+    },
+    {
+      "category": "out_of_bounds",
+      "record": {
+        "record_id": "REC-B-0008",
+        "timestamp": "2026-12-09T00:00:00Z",
+        "metric_value": -316.8,
+        "status": "  active "
+      }
+    },
+    {
+      "category": "out_of_bounds",
+      "record": {
+        "record_id": "REC-B-0009",
+        "timestamp": "2026-12-10T00:00:00Z",
+        "metric_value": 4082.8,
+        "status": "INVALID_STATE"
+      }
+    },
+    {
+      "category": "out_of_bounds",
+      "record": {
+        "record_id": "REC-B-0010",
+        "timestamp": "2026-12-11T00:00:00Z",
+        "metric_value": -409.4,
+        "status": "  active "
+      }
+    },
+    {
+      "category": "out_of_bounds",
+      "record": {
+        "record_id": "REC-B-0011",
+        "timestamp": "2026-12-12T00:00:00Z",
+        "metric_value": 7784.4,
+        "status": "  active "
+      }
+    },
+    {
+      "category": "out_of_bounds",
+      "record": {
+        "record_id": "REC-B-0012",
+        "timestamp": "2026-12-13T00:00:00Z",
+        "metric_value": -336.7,
+        "status": "INVALID_STATE"
+      }
+    },
+    {
+      "category": "out_of_bounds",
+      "record": {
+        "record_id": "REC-B-0013",
+        "timestamp": "2026-12-14T00:00:00Z",
+        "metric_value": 3099.1,
+        "status": "  active "
+      }
+    },
+    {
+      "category": "out_of_bounds",
+      "record": {
+        "record_id": "REC-B-0014",
+        "timestamp": "2026-12-15T00:00:00Z",
+        "metric_value": -100.4,
+        "status": "  active "
+      }
+    },
+    {
+      "category": "out_of_bounds",
+      "record": {
+        "record_id": "REC-B-0015",
+        "timestamp": "2026-12-16T00:00:00Z",
+        "metric_value": 1317.4,
+        "status": "INVALID_STATE"
+      }
+    },
+    {
+      "category": "out_of_bounds",
+      "record": {
+        "record_id": "REC-B-0016",
+        "timestamp": "2026-12-17T00:00:00Z",
+        "metric_value": -123.2,
+        "status": "  active "
+      }
+    },
+    {
+      "category": "out_of_bounds",
+      "record": {
+        "record_id": "REC-B-0017",
+        "timestamp": "2026-12-18T00:00:00Z",
+        "metric_value": 5328.2,
+        "status": "  active "
+      }
+    },
+    {
+      "category": "out_of_bounds",
+      "record": {
+        "record_id": "REC-B-0018",
+        "timestamp": "2026-12-19T00:00:00Z",
+        "metric_value": -425.0,
+        "status": "INVALID_STATE"
+      }
+    },
+    {
+      "category": "out_of_bounds",
+      "record": {
+        "record_id": "REC-B-0019",
+        "timestamp": "2026-12-20T00:00:00Z",
+        "metric_value": 1748.1,
+        "status": "  active "
+      }
+    },
+    {
+      "category": "out_of_bounds",
+      "record": {
+        "record_id": "REC-B-0020",
+        "timestamp": "2026-12-21T00:00:00Z",
+        "metric_value": -207.8,
+        "status": "  active "
+      }
+    },
+    {
+      "category": "out_of_bounds",
+      "record": {
+        "record_id": "REC-B-0021",
+        "timestamp": "2026-12-22T00:00:00Z",
+        "metric_value": 6704.3,
+        "status": "INVALID_STATE"
+      }
+    },
+    {
+      "category": "out_of_bounds",
+      "record": {
+        "record_id": "REC-B-0022",
+        "timestamp": "2026-12-23T00:00:00Z",
+        "metric_value": -98.0,
+        "status": "  active "
+      }
+    },
+    {
+      "category": "out_of_bounds",
+      "record": {
+        "record_id": "REC-B-0023",
+        "timestamp": "2026-12-24T00:00:00Z",
+        "metric_value": 7296.9,
+        "status": "  active "
+      }
+    },
+    {
+      "category": "out_of_bounds",
+      "record": {
+        "record_id": "REC-B-0024",
+        "timestamp": "2026-12-25T00:00:00Z",
+        "metric_value": -247.7,
+        "status": "INVALID_STATE"
+      }
+    },
+    {
+      "category": "out_of_bounds",
+      "record": {
+        "record_id": "REC-B-0025",
+        "timestamp": "2026-12-26T00:00:00Z",
+        "metric_value": 3271.2,
+        "status": "  active "
+      }
+    },
+    {
+      "category": "out_of_bounds",
+      "record": {
+        "record_id": "REC-B-0026",
+        "timestamp": "2026-12-27T00:00:00Z",
+        "metric_value": -328.4,
+        "status": "  active "
+      }
+    },
+    {
+      "category": "out_of_bounds",
+      "record": {
+        "record_id": "REC-B-0027",
+        "timestamp": "2026-12-28T00:00:00Z",
+        "metric_value": 1149.3,
+        "status": "INVALID_STATE"
+      }
+    },
+    {
+      "category": "out_of_bounds",
+      "record": {
+        "record_id": "REC-B-0028",
+        "timestamp": "2026-12-01T00:00:00Z",
+        "metric_value": -375.7,
+        "status": "  active "
+      }
+    },
+    {
+      "category": "out_of_bounds",
+      "record": {
+        "record_id": "REC-B-0029",
+        "timestamp": "2026-12-02T00:00:00Z",
+        "metric_value": 7952.6,
+        "status": "  active "
+      }
+    },
+    {
+      "category": "out_of_bounds",
+      "record": {
+        "record_id": "REC-B-0030",
+        "timestamp": "2026-12-03T00:00:00Z",
+        "metric_value": -54.2,
+        "status": "INVALID_STATE"
+      }
+    },
+    {
+      "category": "out_of_bounds",
+      "record": {
+        "record_id": "REC-B-0031",
+        "timestamp": "2026-12-04T00:00:00Z",
+        "metric_value": 4883.4,
+        "status": "  active "
+      }
+    },
+    {
+      "category": "out_of_bounds",
+      "record": {
+        "record_id": "REC-B-0032",
+        "timestamp": "2026-12-05T00:00:00Z",
+        "metric_value": -88.8,
+        "status": "  active "
+      }
+    },
+    {
+      "category": "out_of_bounds",
+      "record": {
+        "record_id": "REC-B-0033",
+        "timestamp": "2026-12-06T00:00:00Z",
+        "metric_value": 9624.9,
+        "status": "INVALID_STATE"
+      }
+    },
+    {
+      "category": "out_of_bounds",
+      "record": {
+        "record_id": "REC-B-0034",
+        "timestamp": "2026-12-07T00:00:00Z",
+        "metric_value": -259.5,
+        "status": "  active "
+      }
+    },
+    {
+      "category": "out_of_bounds",
+      "record": {
+        "record_id": "REC-B-0035",
+        "timestamp": "2026-12-08T00:00:00Z",
+        "metric_value": 1546.9,
+        "status": "  active "
+      }
+    },
+    {
+      "category": "out_of_bounds",
+      "record": {
+        "record_id": "REC-B-0036",
+        "timestamp": "2026-12-09T00:00:00Z",
+        "metric_value": -125.3,
+        "status": "INVALID_STATE"
+      }
+    },
+    {
+      "category": "out_of_bounds",
+      "record": {
+        "record_id": "REC-B-0037",
+        "timestamp": "2026-12-10T00:00:00Z",
+        "metric_value": 8649.3,
+        "status": "  active "
+      }
+    },
+    {
+      "category": "out_of_bounds",
+      "record": {
+        "record_id": "REC-B-0038",
+        "timestamp": "2026-12-11T00:00:00Z",
+        "metric_value": -228.8,
+        "status": "  active "
+      }
+    },
+    {
+      "category": "out_of_bounds",
+      "record": {
+        "record_id": "REC-B-0039",
+        "timestamp": "2026-12-12T00:00:00Z",
+        "metric_value": 8231.8,
+        "status": "INVALID_STATE"
+      }
+    },
+    {
+      "category": "out_of_bounds",
+      "record": {
+        "record_id": "REC-B-0040",
+        "timestamp": "2026-12-13T00:00:00Z",
+        "metric_value": -334.1,
+        "status": "  active "
+      }
+    },
+    {
+      "category": "out_of_bounds",
+      "record": {
+        "record_id": "REC-B-0041",
+        "timestamp": "2026-12-14T00:00:00Z",
+        "metric_value": 9891.3,
+        "status": "  active "
+      }
+    },
+    {
+      "category": "out_of_bounds",
+      "record": {
+        "record_id": "REC-B-0042",
+        "timestamp": "2026-12-15T00:00:00Z",
+        "metric_value": -298.1,
+        "status": "INVALID_STATE"
+      }
+    },
+    {
+      "category": "out_of_bounds",
+      "record": {
+        "record_id": "REC-B-0043",
+        "timestamp": "2026-12-16T00:00:00Z",
+        "metric_value": 9554.4,
+        "status": "  active "
+      }
+    },
+    {
+      "category": "out_of_bounds",
+      "record": {
+        "record_id": "REC-B-0044",
+        "timestamp": "2026-12-17T00:00:00Z",
+        "metric_value": -445.8,
+        "status": "  active "
+      }
+    },
+    {
+      "category": "out_of_bounds",
+      "record": {
+        "record_id": "REC-B-0045",
+        "timestamp": "2026-12-18T00:00:00Z",
+        "metric_value": 6552.0,
+        "status": "INVALID_STATE"
+      }
+    },
+    {
+      "category": "out_of_bounds",
+      "record": {
+        "record_id": "REC-B-0046",
+        "timestamp": "2026-12-19T00:00:00Z",
+        "metric_value": -359.9,
+        "status": "  active "
+      }
+    },
+    {
+      "category": "out_of_bounds",
+      "record": {
+        "record_id": "REC-B-0047",
+        "timestamp": "2026-12-20T00:00:00Z",
+        "metric_value": 5592.0,
+        "status": "  active "
+      }
+    },
+    {
+      "category": "out_of_bounds",
+      "record": {
+        "record_id": "REC-B-0048",
+        "timestamp": "2026-12-21T00:00:00Z",
+        "metric_value": -415.5,
+        "status": "INVALID_STATE"
+      }
+    },
+    {
+      "category": "out_of_bounds",
+      "record": {
+        "record_id": "REC-B-0049",
+        "timestamp": "2026-12-22T00:00:00Z",
+        "metric_value": 5975.5,
+        "status": "  active "
+      }
+    },
+    {
+      "category": "non_mechanical",
+      "record": {
+        "timestamp": "2026-12-01T12:00:00Z",
+        "metric_value": 453.74,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "non_mechanical",
+      "record": {
+        "timestamp": "2026-12-02T12:00:00Z",
+        "metric_value": 384.64,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "non_mechanical",
+      "record": {
+        "timestamp": "2026-12-03T12:00:00Z",
+        "metric_value": 263.6,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "non_mechanical",
+      "record": {
+        "timestamp": "2026-12-04T12:00:00Z",
+        "metric_value": 166.64,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "non_mechanical",
+      "record": {
+        "timestamp": "2026-12-05T12:00:00Z",
+        "metric_value": 161.26,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "non_mechanical",
+      "record": {
+        "timestamp": "2026-12-06T12:00:00Z",
+        "metric_value": 336.95,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "non_mechanical",
+      "record": {
+        "timestamp": "2026-12-07T12:00:00Z",
+        "metric_value": 394.62,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "non_mechanical",
+      "record": {
+        "timestamp": "2026-12-08T12:00:00Z",
+        "metric_value": 284.58,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "non_mechanical",
+      "record": {
+        "timestamp": "2026-12-09T12:00:00Z",
+        "metric_value": 332.04,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "non_mechanical",
+      "record": {
+        "timestamp": "2026-12-10T12:00:00Z",
+        "metric_value": 173.57,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "non_mechanical",
+      "record": {
+        "timestamp": "2026-12-11T12:00:00Z",
+        "metric_value": 84.87,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "non_mechanical",
+      "record": {
+        "timestamp": "2026-12-12T12:00:00Z",
+        "metric_value": 178.58,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "non_mechanical",
+      "record": {
+        "timestamp": "2026-12-13T12:00:00Z",
+        "metric_value": 172.27,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "non_mechanical",
+      "record": {
+        "timestamp": "2026-12-14T12:00:00Z",
+        "metric_value": 193.87,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "non_mechanical",
+      "record": {
+        "timestamp": "2026-12-15T12:00:00Z",
+        "metric_value": 293.07,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "non_mechanical",
+      "record": {
+        "timestamp": "2026-12-16T12:00:00Z",
+        "metric_value": 112.27,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "non_mechanical",
+      "record": {
+        "timestamp": "2026-12-17T12:00:00Z",
+        "metric_value": 154.07,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "non_mechanical",
+      "record": {
+        "timestamp": "2026-12-18T12:00:00Z",
+        "metric_value": 362.28,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "non_mechanical",
+      "record": {
+        "timestamp": "2026-12-19T12:00:00Z",
+        "metric_value": 367.89,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "non_mechanical",
+      "record": {
+        "timestamp": "2026-12-20T12:00:00Z",
+        "metric_value": 78.9,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "non_mechanical",
+      "record": {
+        "timestamp": "2026-12-21T12:00:00Z",
+        "metric_value": 233.42,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "non_mechanical",
+      "record": {
+        "timestamp": "2026-12-22T12:00:00Z",
+        "metric_value": 294.18,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "non_mechanical",
+      "record": {
+        "timestamp": "2026-12-23T12:00:00Z",
+        "metric_value": 237.1,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "non_mechanical",
+      "record": {
+        "timestamp": "2026-12-24T12:00:00Z",
+        "metric_value": 143.08,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "non_mechanical",
+      "record": {
+        "timestamp": "2026-12-25T12:00:00Z",
+        "metric_value": 239.06,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "non_mechanical",
+      "record": {
+        "timestamp": "2026-12-26T12:00:00Z",
+        "metric_value": 457.18,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "non_mechanical",
+      "record": {
+        "timestamp": "2026-12-27T12:00:00Z",
+        "metric_value": 312.84,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "non_mechanical",
+      "record": {
+        "timestamp": "2026-12-28T12:00:00Z",
+        "metric_value": 362.99,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "non_mechanical",
+      "record": {
+        "timestamp": "2026-12-01T12:00:00Z",
+        "metric_value": 435.53,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "non_mechanical",
+      "record": {
+        "timestamp": "2026-12-02T12:00:00Z",
+        "metric_value": 394.52,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "non_mechanical",
+      "record": {
+        "timestamp": "2026-12-03T12:00:00Z",
+        "metric_value": 221.17,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "non_mechanical",
+      "record": {
+        "timestamp": "2026-12-04T12:00:00Z",
+        "metric_value": 52.65,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "non_mechanical",
+      "record": {
+        "timestamp": "2026-12-05T12:00:00Z",
+        "metric_value": 208.29,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "non_mechanical",
+      "record": {
+        "timestamp": "2026-12-06T12:00:00Z",
+        "metric_value": 389.06,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "non_mechanical",
+      "record": {
+        "timestamp": "2026-12-07T12:00:00Z",
+        "metric_value": 434.05,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "non_mechanical",
+      "record": {
+        "timestamp": "2026-12-08T12:00:00Z",
+        "metric_value": 479.04,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "non_mechanical",
+      "record": {
+        "timestamp": "2026-12-09T12:00:00Z",
+        "metric_value": 238.56,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "non_mechanical",
+      "record": {
+        "timestamp": "2026-12-10T12:00:00Z",
+        "metric_value": 386.38,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "non_mechanical",
+      "record": {
+        "timestamp": "2026-12-11T12:00:00Z",
+        "metric_value": 295.76,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "non_mechanical",
+      "record": {
+        "timestamp": "2026-12-12T12:00:00Z",
+        "metric_value": 321.46,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "non_mechanical",
+      "record": {
+        "timestamp": "2026-12-13T12:00:00Z",
+        "metric_value": 149.24,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "non_mechanical",
+      "record": {
+        "timestamp": "2026-12-14T12:00:00Z",
+        "metric_value": 148.74,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "non_mechanical",
+      "record": {
+        "timestamp": "2026-12-15T12:00:00Z",
+        "metric_value": 246.13,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "non_mechanical",
+      "record": {
+        "timestamp": "2026-12-16T12:00:00Z",
+        "metric_value": 63.06,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "non_mechanical",
+      "record": {
+        "timestamp": "2026-12-17T12:00:00Z",
+        "metric_value": 201.26,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "non_mechanical",
+      "record": {
+        "timestamp": "2026-12-18T12:00:00Z",
+        "metric_value": 355.61,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "non_mechanical",
+      "record": {
+        "timestamp": "2026-12-19T12:00:00Z",
+        "metric_value": 231.94,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "non_mechanical",
+      "record": {
+        "timestamp": "2026-12-20T12:00:00Z",
+        "metric_value": 124.27,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "non_mechanical",
+      "record": {
+        "timestamp": "2026-12-21T12:00:00Z",
+        "metric_value": 260.33,
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "category": "non_mechanical",
+      "record": {
+        "timestamp": "2026-12-22T12:00:00Z",
+        "metric_value": 107.43,
+        "status": "ACTIVE"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "change_id": "CHG-0000",
+      "domain": "schema",
+      "severity": "critical",
+      "blast_radius": 1,
+      "flakiness": 0.0,
+      "user_visible": false,
+      "current_layer": "ui"
+    },
+    {
+      "change_id": "CHG-0001",
+      "domain": "business_rule",
+      "severity": "high",
+      "blast_radius": 2,
+      "flakiness": 0.1,
+      "user_visible": false,
+      "current_layer": "api"
+    },
+    {
+      "change_id": "CHG-0002",
+      "domain": "contract",
+      "severity": "medium",
+      "blast_radius": 3,
+      "flakiness": 0.2,
+      "user_visible": false,
+      "current_layer": "service"
+    },
+    {
+      "change_id": "CHG-0003",
+      "domain": "workflow",
+      "severity": "low",
+      "blast_radius": 4,
+      "flakiness": 0.3,
+      "user_visible": true,
+      "current_layer": "data"
+    },
+    {
+      "change_id": "CHG-0004",
+      "domain": "schema",
+      "severity": "critical",
+      "blast_radius": 5,
+      "flakiness": 0.4,
+      "user_visible": false,
+      "current_layer": null
+    },
+    {
+      "change_id": "CHG-0005",
+      "domain": "business_rule",
+      "severity": "high",
+      "blast_radius": 1,
+      "flakiness": 0.5,
+      "user_visible": false,
+      "current_layer": "ui"
+    },
+    {
+      "change_id": "CHG-0006",
+      "domain": "contract",
+      "severity": "medium",
+      "blast_radius": 2,
+      "flakiness": 0.6,
+      "user_visible": false,
+      "current_layer": "api"
+    },
+    {
+      "change_id": "CHG-0007",
+      "domain": "workflow",
+      "severity": "low",
+      "blast_radius": 3,
+      "flakiness": 0.7,
+      "user_visible": true,
+      "current_layer": "service"
+    },
+    {
+      "change_id": "CHG-0008",
+      "domain": "schema",
+      "severity": "critical",
+      "blast_radius": 4,
+      "flakiness": 0.8,
+      "user_visible": false,
+      "current_layer": "data"
+    },
+    {
+      "change_id": "CHG-0009",
+      "domain": "business_rule",
+      "severity": "high",
+      "blast_radius": 5,
+      "flakiness": 0.9,
+      "user_visible": false,
+      "current_layer": null
+    },
+    {
+      "change_id": "CHG-0010",
+      "domain": "contract",
+      "severity": "medium",
+      "blast_radius": 1,
+      "flakiness": 0.0,
+      "user_visible": false,
+      "current_layer": "ui"
+    },
+    {
+      "change_id": "CHG-0011",
+      "domain": "workflow",
+      "severity": "low",
+      "blast_radius": 2,
+      "flakiness": 0.1,
+      "user_visible": true,
+      "current_layer": "api"
+    },
+    {
+      "change_id": "CHG-0012",
+      "domain": "schema",
+      "severity": "critical",
+      "blast_radius": 3,
+      "flakiness": 0.2,
+      "user_visible": false,
+      "current_layer": "service"
+    },
+    {
+      "change_id": "CHG-0013",
+      "domain": "business_rule",
+      "severity": "high",
+      "blast_radius": 4,
+      "flakiness": 0.3,
+      "user_visible": false,
+      "current_layer": "data"
+    },
+    {
+      "change_id": "CHG-0014",
+      "domain": "contract",
+      "severity": "medium",
+      "blast_radius": 5,
+      "flakiness": 0.4,
+      "user_visible": false,
+      "current_layer": null
+    },
+    {
+      "change_id": "CHG-0015",
+      "domain": "workflow",
+      "severity": "low",
+      "blast_radius": 1,
+      "flakiness": 0.5,
+      "user_visible": true,
+      "current_layer": "ui"
+    },
+    {
+      "change_id": "CHG-0016",
+      "domain": "schema",
+      "severity": "critical",
+      "blast_radius": 2,
+      "flakiness": 0.6,
+      "user_visible": false,
+      "current_layer": "api"
+    },
+    {
+      "change_id": "CHG-0017",
+      "domain": "business_rule",
+      "severity": "high",
+      "blast_radius": 3,
+      "flakiness": 0.7,
+      "user_visible": false,
+      "current_layer": "service"
+    },
+    {
+      "change_id": "CHG-0018",
+      "domain": "contract",
+      "severity": "medium",
+      "blast_radius": 4,
+      "flakiness": 0.8,
+      "user_visible": false,
+      "current_layer": "data"
+    },
+    {
+      "change_id": "CHG-0019",
+      "domain": "workflow",
+      "severity": "low",
+      "blast_radius": 5,
+      "flakiness": 0.9,
+      "user_visible": true,
+      "current_layer": null
+    },
+    {
+      "change_id": "CHG-0020",
+      "domain": "schema",
+      "severity": "critical",
+      "blast_radius": 1,
+      "flakiness": 0.0,
+      "user_visible": false,
+      "current_layer": "ui"
+    },
+    {
+      "change_id": "CHG-0021",
+      "domain": "business_rule",
+      "severity": "high",
+      "blast_radius": 2,
+      "flakiness": 0.1,
+      "user_visible": false,
+      "current_layer": "api"
+    },
+    {
+      "change_id": "CHG-0022",
+      "domain": "contract",
+      "severity": "medium",
+      "blast_radius": 3,
+      "flakiness": 0.2,
+      "user_visible": false,
+      "current_layer": "service"
+    },
+    {
+      "change_id": "CHG-0023",
+      "domain": "workflow",
+      "severity": "low",
+      "blast_radius": 4,
+      "flakiness": 0.3,
+      "user_visible": true,
+      "current_layer": "data"
+    },
+    {
+      "change_id": "CHG-0024",
+      "domain": "schema",
+      "severity": "critical",
+      "blast_radius": 5,
+      "flakiness": 0.4,
+      "user_visible": false,
+      "current_layer": null
+    },
+    {
+      "change_id": "CHG-0025",
+      "domain": "business_rule",
+      "severity": "high",
+      "blast_radius": 1,
+      "flakiness": 0.5,
+      "user_visible": false,
+      "current_layer": "ui"
+    },
+    {
+      "change_id": "CHG-0026",
+      "domain": "contract",
+      "severity": "medium",
+      "blast_radius": 2,
+      "flakiness": 0.6,
+      "user_visible": false,
+      "current_layer": "api"
+    },
+    {
+      "change_id": "CHG-0027",
+      "domain": "workflow",
+      "severity": "low",
+      "blast_radius": 3,
+      "flakiness": 0.7,
+      "user_visible": true,
+      "current_layer": "service"
+    },
+    {
+      "change_id": "CHG-0028",
+      "domain": "schema",
+      "severity": "critical",
+      "blast_radius": 4,
+      "flakiness": 0.8,
+      "user_visible": false,
+      "current_layer": "data"
+    },
+    {
+      "change_id": "CHG-0029",
+      "domain": "business_rule",
+      "severity": "high",
+      "blast_radius": 5,
+      "flakiness": 0.9,
+      "user_visible": false,
+      "current_layer": null
+    },
+    {
+      "change_id": "CHG-0030",
+      "domain": "contract",
+      "severity": "medium",
+      "blast_radius": 1,
+      "flakiness": 0.0,
+      "user_visible": false,
+      "current_layer": "ui"
+    },
+    {
+      "change_id": "CHG-0031",
+      "domain": "workflow",
+      "severity": "low",
+      "blast_radius": 2,
+      "flakiness": 0.1,
+      "user_visible": true,
+      "current_layer": "api"
+    },
+    {
+      "change_id": "CHG-0032",
+      "domain": "schema",
+      "severity": "critical",
+      "blast_radius": 3,
+      "flakiness": 0.2,
+      "user_visible": false,
+      "current_layer": "service"
+    },
+    {
+      "change_id": "CHG-0033",
+      "domain": "business_rule",
+      "severity": "high",
+      "blast_radius": 4,
+      "flakiness": 0.3,
+      "user_visible": false,
+      "current_layer": "data"
+    },
+    {
+      "change_id": "CHG-0034",
+      "domain": "contract",
+      "severity": "medium",
+      "blast_radius": 5,
+      "flakiness": 0.4,
+      "user_visible": false,
+      "current_layer": null
+    },
+    {
+      "change_id": "CHG-0035",
+      "domain": "workflow",
+      "severity": "low",
+      "blast_radius": 1,
+      "flakiness": 0.5,
+      "user_visible": true,
+      "current_layer": "ui"
+    },
+    {
+      "change_id": "CHG-0036",
+      "domain": "schema",
+      "severity": "critical",
+      "blast_radius": 2,
+      "flakiness": 0.6,
+      "user_visible": false,
+      "current_layer": "api"
+    },
+    {
+      "change_id": "CHG-0037",
+      "domain": "business_rule",
+      "severity": "high",
+      "blast_radius": 3,
+      "flakiness": 0.7,
+      "user_visible": false,
+      "current_layer": "service"
+    },
+    {
+      "change_id": "CHG-0038",
+      "domain": "contract",
+      "severity": "medium",
+      "blast_radius": 4,
+      "flakiness": 0.8,
+      "user_visible": false,
+      "current_layer": "data"
+    },
+    {
+      "change_id": "CHG-0039",
+      "domain": "workflow",
+      "severity": "low",
+      "blast_radius": 5,
+      "flakiness": 0.9,
+      "user_visible": true,
+      "current_layer": null
+    },
+    {
+      "change_id": "CHG-0040",
+      "domain": "schema",
+      "severity": "critical",
+      "blast_radius": 1,
+      "flakiness": 0.0,
+      "user_visible": false,
+      "current_layer": "ui"
+    },
+    {
+      "change_id": "CHG-0041",
+      "domain": "business_rule",
+      "severity": "high",
+      "blast_radius": 2,
+      "flakiness": 0.1,
+      "user_visible": false,
+      "current_layer": "api"
+    },
+    {
+      "change_id": "CHG-0042",
+      "domain": "contract",
+      "severity": "medium",
+      "blast_radius": 3,
+      "flakiness": 0.2,
+      "user_visible": false,
+      "current_layer": "service"
+    },
+    {
+      "change_id": "CHG-0043",
+      "domain": "workflow",
+      "severity": "low",
+      "blast_radius": 4,
+      "flakiness": 0.3,
+      "user_visible": true,
+      "current_layer": "data"
+    },
+    {
+      "change_id": "CHG-0044",
+      "domain": "schema",
+      "severity": "critical",
+      "blast_radius": 5,
+      "flakiness": 0.4,
+      "user_visible": false,
+      "current_layer": null
+    },
+    {
+      "change_id": "CHG-0045",
+      "domain": "business_rule",
+      "severity": "high",
+      "blast_radius": 1,
+      "flakiness": 0.5,
+      "user_visible": false,
+      "current_layer": "ui"
+    },
+    {
+      "change_id": "CHG-0046",
+      "domain": "contract",
+      "severity": "medium",
+      "blast_radius": 2,
+      "flakiness": 0.6,
+      "user_visible": false,
+      "current_layer": "api"
+    },
+    {
+      "change_id": "CHG-0047",
+      "domain": "workflow",
+      "severity": "low",
+      "blast_radius": 3,
+      "flakiness": 0.7,
+      "user_visible": true,
+      "current_layer": "service"
+    },
+    {
+      "change_id": "CHG-0048",
+      "domain": "schema",
+      "severity": "critical",
+      "blast_radius": 4,
+      "flakiness": 0.8,
+      "user_visible": false,
+      "current_layer": "data"
+    },
+    {
+      "change_id": "CHG-0049",
+      "domain": "business_rule",
+      "severity": "high",
+      "blast_radius": 5,
+      "flakiness": 0.9,
+      "user_visible": false,
+      "current_layer": null
+    },
+    {
+      "change_id": "CHG-0050",
+      "domain": "contract",
+      "severity": "medium",
+      "blast_radius": 1,
+      "flakiness": 0.0,
+      "user_visible": false,
+      "current_layer": "ui"
+    },
+    {
+      "change_id": "CHG-0051",
+      "domain": "workflow",
+      "severity": "low",
+      "blast_radius": 2,
+      "flakiness": 0.1,
+      "user_visible": true,
+      "current_layer": "api"
+    },
+    {
+      "change_id": "CHG-0052",
+      "domain": "schema",
+      "severity": "critical",
+      "blast_radius": 3,
+      "flakiness": 0.2,
+      "user_visible": false,
+      "current_layer": "service"
+    },
+    {
+      "change_id": "CHG-0053",
+      "domain": "business_rule",
+      "severity": "high",
+      "blast_radius": 4,
+      "flakiness": 0.3,
+      "user_visible": false,
+      "current_layer": "data"
+    },
+    {
+      "change_id": "CHG-0054",
+      "domain": "contract",
+      "severity": "medium",
+      "blast_radius": 5,
+      "flakiness": 0.4,
+      "user_visible": false,
+      "current_layer": null
+    },
+    {
+      "change_id": "CHG-0055",
+      "domain": "workflow",
+      "severity": "low",
+      "blast_radius": 1,
+      "flakiness": 0.5,
+      "user_visible": true,
+      "current_layer": "ui"
+    },
+    {
+      "change_id": "CHG-0056",
+      "domain": "schema",
+      "severity": "critical",
+      "blast_radius": 2,
+      "flakiness": 0.6,
+      "user_visible": false,
+      "current_layer": "api"
+    },
+    {
+      "change_id": "CHG-0057",
+      "domain": "business_rule",
+      "severity": "high",
+      "blast_radius": 3,
+      "flakiness": 0.7,
+      "user_visible": false,
+      "current_layer": "service"
+    },
+    {
+      "change_id": "CHG-0058",
+      "domain": "contract",
+      "severity": "medium",
+      "blast_radius": 4,
+      "flakiness": 0.8,
+      "user_visible": false,
+      "current_layer": "data"
+    },
+    {
+      "change_id": "CHG-0059",
+      "domain": "workflow",
+      "severity": "low",
+      "blast_radius": 5,
+      "flakiness": 0.9,
+      "user_visible": true,
+      "current_layer": null
+    },
+    {
+      "change_id": "CHG-0060",
+      "domain": "schema",
+      "severity": "critical",
+      "blast_radius": 1,
+      "flakiness": 0.0,
+      "user_visible": false,
+      "current_layer": "ui"
+    },
+    {
+      "change_id": "CHG-0061",
+      "domain": "business_rule",
+      "severity": "high",
+      "blast_radius": 2,
+      "flakiness": 0.1,
+      "user_visible": false,
+      "current_layer": "api"
+    },
+    {
+      "change_id": "CHG-0062",
+      "domain": "contract",
+      "severity": "medium",
+      "blast_radius": 3,
+      "flakiness": 0.2,
+      "user_visible": false,
+      "current_layer": "service"
+    },
+    {
+      "change_id": "CHG-0063",
+      "domain": "workflow",
+      "severity": "low",
+      "blast_radius": 4,
+      "flakiness": 0.3,
+      "user_visible": true,
+      "current_layer": "data"
+    },
+    {
+      "change_id": "CHG-0064",
+      "domain": "schema",
+      "severity": "critical",
+      "blast_radius": 5,
+      "flakiness": 0.4,
+      "user_visible": false,
+      "current_layer": null
+    },
+    {
+      "change_id": "CHG-0065",
+      "domain": "business_rule",
+      "severity": "high",
+      "blast_radius": 1,
+      "flakiness": 0.5,
+      "user_visible": false,
+      "current_layer": "ui"
+    },
+    {
+      "change_id": "CHG-0066",
+      "domain": "contract",
+      "severity": "medium",
+      "blast_radius": 2,
+      "flakiness": 0.6,
+      "user_visible": false,
+      "current_layer": "api"
+    },
+    {
+      "change_id": "CHG-0067",
+      "domain": "workflow",
+      "severity": "low",
+      "blast_radius": 3,
+      "flakiness": 0.7,
+      "user_visible": true,
+      "current_layer": "service"
+    },
+    {
+      "change_id": "CHG-0068",
+      "domain": "schema",
+      "severity": "critical",
+      "blast_radius": 4,
+      "flakiness": 0.8,
+      "user_visible": false,
+      "current_layer": "data"
+    },
+    {
+      "change_id": "CHG-0069",
+      "domain": "business_rule",
+      "severity": "high",
+      "blast_radius": 5,
+      "flakiness": 0.9,
+      "user_visible": false,
+      "current_layer": null
+    },
+    {
+      "change_id": "CHG-0070",
+      "domain": "contract",
+      "severity": "medium",
+      "blast_radius": 1,
+      "flakiness": 0.0,
+      "user_visible": false,
+      "current_layer": "ui"
+    },
+    {
+      "change_id": "CHG-0071",
+      "domain": "workflow",
+      "severity": "low",
+      "blast_radius": 2,
+      "flakiness": 0.1,
+      "user_visible": true,
+      "current_layer": "api"
+    },
+    {
+      "change_id": "CHG-0072",
+      "domain": "schema",
+      "severity": "critical",
+      "blast_radius": 3,
+      "flakiness": 0.2,
+      "user_visible": false,
+      "current_layer": "service"
+    },
+    {
+      "change_id": "CHG-0073",
+      "domain": "business_rule",
+      "severity": "high",
+      "blast_radius": 4,
+      "flakiness": 0.3,
+      "user_visible": false,
+      "current_layer": "data"
+    },
+    {
+      "change_id": "CHG-0074",
+      "domain": "contract",
+      "severity": "medium",
+      "blast_radius": 5,
+      "flakiness": 0.4,
+      "user_visible": false,
+      "current_layer": null
+    },
+    {
+      "change_id": "CHG-0075",
+      "domain": "workflow",
+      "severity": "low",
+      "blast_radius": 1,
+      "flakiness": 0.5,
+      "user_visible": true,
+      "current_layer": "ui"
+    },
+    {
+      "change_id": "CHG-0076",
+      "domain": "schema",
+      "severity": "critical",
+      "blast_radius": 2,
+      "flakiness": 0.6,
+      "user_visible": false,
+      "current_layer": "api"
+    },
+    {
+      "change_id": "CHG-0077",
+      "domain": "business_rule",
+      "severity": "high",
+      "blast_radius": 3,
+      "flakiness": 0.7,
+      "user_visible": false,
+      "current_layer": "service"
+    },
+    {
+      "change_id": "CHG-0078",
+      "domain": "contract",
+      "severity": "medium",
+      "blast_radius": 4,
+      "flakiness": 0.8,
+      "user_visible": false,
+      "current_layer": "data"
+    },
+    {
+      "change_id": "CHG-0079",
+      "domain": "workflow",
+      "severity": "low",
+      "blast_radius": 5,
+      "flakiness": 0.9,
+      "user_visible": true,
+      "current_layer": null
+    },
+    {
+      "change_id": "CHG-0080",
+      "domain": "schema",
+      "severity": "critical",
+      "blast_radius": 1,
+      "flakiness": 0.0,
+      "user_visible": false,
+      "current_layer": "ui"
+    },
+    {
+      "change_id": "CHG-0081",
+      "domain": "business_rule",
+      "severity": "high",
+      "blast_radius": 2,
+      "flakiness": 0.1,
+      "user_visible": false,
+      "current_layer": "api"
+    },
+    {
+      "change_id": "CHG-0082",
+      "domain": "contract",
+      "severity": "medium",
+      "blast_radius": 3,
+      "flakiness": 0.2,
+      "user_visible": false,
+      "current_layer": "service"
+    },
+    {
+      "change_id": "CHG-0083",
+      "domain": "workflow",
+      "severity": "low",
+      "blast_radius": 4,
+      "flakiness": 0.3,
+      "user_visible": true,
+      "current_layer": "data"
+    },
+    {
+      "change_id": "CHG-0084",
+      "domain": "schema",
+      "severity": "critical",
+      "blast_radius": 5,
+      "flakiness": 0.4,
+      "user_visible": false,
+      "current_layer": null
+    },
+    {
+      "change_id": "CHG-0085",
+      "domain": "business_rule",
+      "severity": "high",
+      "blast_radius": 1,
+      "flakiness": 0.5,
+      "user_visible": false,
+      "current_layer": "ui"
+    },
+    {
+      "change_id": "CHG-0086",
+      "domain": "contract",
+      "severity": "medium",
+      "blast_radius": 2,
+      "flakiness": 0.6,
+      "user_visible": false,
+      "current_layer": "api"
+    },
+    {
+      "change_id": "CHG-0087",
+      "domain": "workflow",
+      "severity": "low",
+      "blast_radius": 3,
+      "flakiness": 0.7,
+      "user_visible": true,
+      "current_layer": "service"
+    },
+    {
+      "change_id": "CHG-0088",
+      "domain": "schema",
+      "severity": "critical",
+      "blast_radius": 4,
+      "flakiness": 0.8,
+      "user_visible": false,
+      "current_layer": "data"
+    },
+    {
+      "change_id": "CHG-0089",
+      "domain": "business_rule",
+      "severity": "high",
+      "blast_radius": 5,
+      "flakiness": 0.9,
+      "user_visible": false,
+      "current_layer": null
+    },
+    {
+      "change_id": "CHG-0090",
+      "domain": "contract",
+      "severity": "medium",
+      "blast_radius": 1,
+      "flakiness": 0.0,
+      "user_visible": false,
+      "current_layer": "ui"
+    },
+    {
+      "change_id": "CHG-0091",
+      "domain": "workflow",
+      "severity": "low",
+      "blast_radius": 2,
+      "flakiness": 0.1,
+      "user_visible": true,
+      "current_layer": "api"
+    },
+    {
+      "change_id": "CHG-0092",
+      "domain": "schema",
+      "severity": "critical",
+      "blast_radius": 3,
+      "flakiness": 0.2,
+      "user_visible": false,
+      "current_layer": "service"
+    },
+    {
+      "change_id": "CHG-0093",
+      "domain": "business_rule",
+      "severity": "high",
+      "blast_radius": 4,
+      "flakiness": 0.3,
+      "user_visible": false,
+      "current_layer": "data"
+    },
+    {
+      "change_id": "CHG-0094",
+      "domain": "contract",
+      "severity": "medium",
+      "blast_radius": 5,
+      "flakiness": 0.4,
+      "user_visible": false,
+      "current_layer": null
+    },
+    {
+      "change_id": "CHG-0095",
+      "domain": "workflow",
+      "severity": "low",
+      "blast_radius": 1,
+      "flakiness": 0.5,
+      "user_visible": true,
+      "current_layer": "ui"
+    },
+    {
+      "change_id": "CHG-0096",
+      "domain": "schema",
+      "severity": "critical",
+      "blast_radius": 2,
+      "flakiness": 0.6,
+      "user_visible": false,
+      "current_layer": "api"
+    },
+    {
+      "change_id": "CHG-0097",
+      "domain": "business_rule",
+      "severity": "high",
+      "blast_radius": 3,
+      "flakiness": 0.7,
+      "user_visible": false,
+      "current_layer": "service"
+    },
+    {
+      "change_id": "CHG-0098",
+      "domain": "contract",
+      "severity": "medium",
+      "blast_radius": 4,
+      "flakiness": 0.8,
+      "user_visible": false,
+      "current_layer": "data"
+    },
+    {
+      "change_id": "CHG-0099",
+      "domain": "workflow",
+      "severity": "low",
+      "blast_radius": 5,
+      "flakiness": 0.9,
+      "user_visible": true,
+      "current_layer": null
+    },
+    {
+      "change_id": "CHG-0100",
+      "domain": "schema",
+      "severity": "critical",
+      "blast_radius": 1,
+      "flakiness": 0.0,
+      "user_visible": false,
+      "current_layer": "ui"
+    },
+    {
+      "change_id": "CHG-0101",
+      "domain": "business_rule",
+      "severity": "high",
+      "blast_radius": 2,
+      "flakiness": 0.1,
+      "user_visible": false,
+      "current_layer": "api"
+    },
+    {
+      "change_id": "CHG-0102",
+      "domain": "contract",
+      "severity": "medium",
+      "blast_radius": 3,
+      "flakiness": 0.2,
+      "user_visible": false,
+      "current_layer": "service"
+    },
+    {
+      "change_id": "CHG-0103",
+      "domain": "workflow",
+      "severity": "low",
+      "blast_radius": 4,
+      "flakiness": 0.3,
+      "user_visible": true,
+      "current_layer": "data"
+    },
+    {
+      "change_id": "CHG-0104",
+      "domain": "schema",
+      "severity": "critical",
+      "blast_radius": 5,
+      "flakiness": 0.4,
+      "user_visible": false,
+      "current_layer": null
+    },
+    {
+      "change_id": "CHG-0105",
+      "domain": "business_rule",
+      "severity": "high",
+      "blast_radius": 1,
+      "flakiness": 0.5,
+      "user_visible": false,
+      "current_layer": "ui"
+    },
+    {
+      "change_id": "CHG-0106",
+      "domain": "contract",
+      "severity": "medium",
+      "blast_radius": 2,
+      "flakiness": 0.6,
+      "user_visible": false,
+      "current_layer": "api"
+    },
+    {
+      "change_id": "CHG-0107",
+      "domain": "workflow",
+      "severity": "low",
+      "blast_radius": 3,
+      "flakiness": 0.7,
+      "user_visible": true,
+      "current_layer": "service"
+    },
+    {
+      "change_id": "CHG-0108",
+      "domain": "schema",
+      "severity": "critical",
+      "blast_radius": 4,
+      "flakiness": 0.8,
+      "user_visible": false,
+      "current_layer": "data"
+    },
+    {
+      "change_id": "CHG-0109",
+      "domain": "business_rule",
+      "severity": "high",
+      "blast_radius": 5,
+      "flakiness": 0.9,
+      "user_visible": false,
+      "current_layer": null
+    },
+    {
+      "change_id": "CHG-0110",
+      "domain": "contract",
+      "severity": "medium",
+      "blast_radius": 1,
+      "flakiness": 0.0,
+      "user_visible": false,
+      "current_layer": "ui"
+    },
+    {
+      "change_id": "CHG-0111",
+      "domain": "workflow",
+      "severity": "low",
+      "blast_radius": 2,
+      "flakiness": 0.1,
+      "user_visible": true,
+      "current_layer": "api"
+    },
+    {
+      "change_id": "CHG-0112",
+      "domain": "schema",
+      "severity": "critical",
+      "blast_radius": 3,
+      "flakiness": 0.2,
+      "user_visible": false,
+      "current_layer": "service"
+    },
+    {
+      "change_id": "CHG-0113",
+      "domain": "business_rule",
+      "severity": "high",
+      "blast_radius": 4,
+      "flakiness": 0.3,
+      "user_visible": false,
+      "current_layer": "data"
+    },
+    {
+      "change_id": "CHG-0114",
+      "domain": "contract",
+      "severity": "medium",
+      "blast_radius": 5,
+      "flakiness": 0.4,
+      "user_visible": false,
+      "current_layer": null
+    },
+    {
+      "change_id": "CHG-0115",
+      "domain": "workflow",
+      "severity": "low",
+      "blast_radius": 1,
+      "flakiness": 0.5,
+      "user_visible": true,
+      "current_layer": "ui"
+    },
+    {
+      "change_id": "CHG-0116",
+      "domain": "schema",
+      "severity": "critical",
+      "blast_radius": 2,
+      "flakiness": 0.6,
+      "user_visible": false,
+      "current_layer": "api"
+    },
+    {
+      "change_id": "CHG-0117",
+      "domain": "business_rule",
+      "severity": "high",
+      "blast_radius": 3,
+      "flakiness": 0.7,
+      "user_visible": false,
+      "current_layer": "service"
+    },
+    {
+      "change_id": "CHG-0118",
+      "domain": "contract",
+      "severity": "medium",
+      "blast_radius": 4,
+      "flakiness": 0.8,
+      "user_visible": false,
+      "current_layer": "data"
+    },
+    {
+      "change_id": "CHG-0119",
+      "domain": "workflow",
+      "severity": "low",
+      "blast_radius": 5,
+      "flakiness": 0.9,
+      "user_visible": true,
+      "current_layer": null
+    },
+    {
+      "change_id": "CHG-0120",
+      "domain": "schema",
+      "severity": "critical",
+      "blast_radius": 1,
+      "flakiness": 0.0,
+      "user_visible": false,
+      "current_layer": "ui"
+    },
+    {
+      "change_id": "CHG-0121",
+      "domain": "business_rule",
+      "severity": "high",
+      "blast_radius": 2,
+      "flakiness": 0.1,
+      "user_visible": false,
+      "current_layer": "api"
+    },
+    {
+      "change_id": "CHG-0122",
+      "domain": "contract",
+      "severity": "medium",
+      "blast_radius": 3,
+      "flakiness": 0.2,
+      "user_visible": false,
+      "current_layer": "service"
+    },
+    {
+      "change_id": "CHG-0123",
+      "domain": "workflow",
+      "severity": "low",
+      "blast_radius": 4,
+      "flakiness": 0.3,
+      "user_visible": true,
+      "current_layer": "data"
+    },
+    {
+      "change_id": "CHG-0124",
+      "domain": "schema",
+      "severity": "critical",
+      "blast_radius": 5,
+      "flakiness": 0.4,
+      "user_visible": false,
+      "current_layer": null
+    },
+    {
+      "change_id": "CHG-0125",
+      "domain": "business_rule",
+      "severity": "high",
+      "blast_radius": 1,
+      "flakiness": 0.5,
+      "user_visible": false,
+      "current_layer": "ui"
+    },
+    {
+      "change_id": "CHG-0126",
+      "domain": "contract",
+      "severity": "medium",
+      "blast_radius": 2,
+      "flakiness": 0.6,
+      "user_visible": false,
+      "current_layer": "api"
+    },
+    {
+      "change_id": "CHG-0127",
+      "domain": "workflow",
+      "severity": "low",
+      "blast_radius": 3,
+      "flakiness": 0.7,
+      "user_visible": true,
+      "current_layer": "service"
+    },
+    {
+      "change_id": "CHG-0128",
+      "domain": "schema",
+      "severity": "critical",
+      "blast_radius": 4,
+      "flakiness": 0.8,
+      "user_visible": false,
+      "current_layer": "data"
+    },
+    {
+      "change_id": "CHG-0129",
+      "domain": "business_rule",
+      "severity": "high",
+      "blast_radius": 5,
+      "flakiness": 0.9,
+      "user_visible": false,
+      "current_layer": null
+    },
+    {
+      "change_id": "CHG-0130",
+      "domain": "contract",
+      "severity": "medium",
+      "blast_radius": 1,
+      "flakiness": 0.0,
+      "user_visible": false,
+      "current_layer": "ui"
+    },
+    {
+      "change_id": "CHG-0131",
+      "domain": "workflow",
+      "severity": "low",
+      "blast_radius": 2,
+      "flakiness": 0.1,
+      "user_visible": true,
+      "current_layer": "api"
+    },
+    {
+      "change_id": "CHG-0132",
+      "domain": "schema",
+      "severity": "critical",
+      "blast_radius": 3,
+      "flakiness": 0.2,
+      "user_visible": false,
+      "current_layer": "service"
+    },
+    {
+      "change_id": "CHG-0133",
+      "domain": "business_rule",
+      "severity": "high",
+      "blast_radius": 4,
+      "flakiness": 0.3,
+      "user_visible": false,
+      "current_layer": "data"
+    },
+    {
+      "change_id": "CHG-0134",
+      "domain": "contract",
+      "severity": "medium",
+      "blast_radius": 5,
+      "flakiness": 0.4,
+      "user_visible": false,
+      "current_layer": null
+    },
+    {
+      "change_id": "CHG-0135",
+      "domain": "workflow",
+      "severity": "low",
+      "blast_radius": 1,
+      "flakiness": 0.5,
+      "user_visible": true,
+      "current_layer": "ui"
+    },
+    {
+      "change_id": "CHG-0136",
+      "domain": "schema",
+      "severity": "critical",
+      "blast_radius": 2,
+      "flakiness": 0.6,
+      "user_visible": false,
+      "current_layer": "api"
+    },
+    {
+      "change_id": "CHG-0137",
+      "domain": "business_rule",
+      "severity": "high",
+      "blast_radius": 3,
+      "flakiness": 0.7,
+      "user_visible": false,
+      "current_layer": "service"
+    },
+    {
+      "change_id": "CHG-0138",
+      "domain": "contract",
+      "severity": "medium",
+      "blast_radius": 4,
+      "flakiness": 0.8,
+      "user_visible": false,
+      "current_layer": "data"
+    },
+    {
+      "change_id": "CHG-0139",
+      "domain": "workflow",
+      "severity": "low",
+      "blast_radius": 5,
+      "flakiness": 0.9,
+      "user_visible": true,
+      "current_layer": null
+    },
+    {
+      "change_id": "CHG-0140",
+      "domain": "schema",
+      "severity": "critical",
+      "blast_radius": 1,
+      "flakiness": 0.0,
+      "user_visible": false,
+      "current_layer": "ui"
+    },
+    {
+      "change_id": "CHG-0141",
+      "domain": "business_rule",
+      "severity": "high",
+      "blast_radius": 2,
+      "flakiness": 0.1,
+      "user_visible": false,
+      "current_layer": "api"
+    },
+    {
+      "change_id": "CHG-0142",
+      "domain": "contract",
+      "severity": "medium",
+      "blast_radius": 3,
+      "flakiness": 0.2,
+      "user_visible": false,
+      "current_layer": "service"
+    },
+    {
+      "change_id": "CHG-0143",
+      "domain": "workflow",
+      "severity": "low",
+      "blast_radius": 4,
+      "flakiness": 0.3,
+      "user_visible": true,
+      "current_layer": "data"
+    },
+    {
+      "change_id": "CHG-0144",
+      "domain": "schema",
+      "severity": "critical",
+      "blast_radius": 5,
+      "flakiness": 0.4,
+      "user_visible": false,
+      "current_layer": null
+    },
+    {
+      "change_id": "CHG-0145",
+      "domain": "business_rule",
+      "severity": "high",
+      "blast_radius": 1,
+      "flakiness": 0.5,
+      "user_visible": false,
+      "current_layer": "ui"
+    },
+    {
+      "change_id": "CHG-0146",
+      "domain": "contract",
+      "severity": "medium",
+      "blast_radius": 2,
+      "flakiness": 0.6,
+      "user_visible": false,
+      "current_layer": "api"
+    },
+    {
+      "change_id": "CHG-0147",
+      "domain": "workflow",
+      "severity": "low",
+      "blast_radius": 3,
+      "flakiness": 0.7,
+      "user_visible": true,
+      "current_layer": "service"
+    },
+    {
+      "change_id": "CHG-0148",
+      "domain": "schema",
+      "severity": "critical",
+      "blast_radius": 4,
+      "flakiness": 0.8,
+      "user_visible": false,
+      "current_layer": "data"
+    },
+    {
+      "change_id": "CHG-0149",
+      "domain": "business_rule",
+      "severity": "high",
+      "blast_radius": 5,
+      "flakiness": 0.9,
+      "user_visible": false,
+      "current_layer": null
+    },
+    {
+      "change_id": "CHG-0150",
+      "domain": "contract",
+      "severity": "medium",
+      "blast_radius": 1,
+      "flakiness": 0.0,
+      "user_visible": false,
+      "current_layer": "ui"
+    },
+    {
+      "change_id": "CHG-0151",
+      "domain": "workflow",
+      "severity": "low",
+      "blast_radius": 2,
+      "flakiness": 0.1,
+      "user_visible": true,
+      "current_layer": "api"
+    },
+    {
+      "change_id": "CHG-0152",
+      "domain": "schema",
+      "severity": "critical",
+      "blast_radius": 3,
+      "flakiness": 0.2,
+      "user_visible": false,
+      "current_layer": "service"
+    },
+    {
+      "change_id": "CHG-0153",
+      "domain": "business_rule",
+      "severity": "high",
+      "blast_radius": 4,
+      "flakiness": 0.3,
+      "user_visible": false,
+      "current_layer": "data"
+    },
+    {
+      "change_id": "CHG-0154",
+      "domain": "contract",
+      "severity": "medium",
+      "blast_radius": 5,
+      "flakiness": 0.4,
+      "user_visible": false,
+      "current_layer": null
+    },
+    {
+      "change_id": "CHG-0155",
+      "domain": "workflow",
+      "severity": "low",
+      "blast_radius": 1,
+      "flakiness": 0.5,
+      "user_visible": true,
+      "current_layer": "ui"
+    },
+    {
+      "change_id": "CHG-0156",
+      "domain": "schema",
+      "severity": "critical",
+      "blast_radius": 2,
+      "flakiness": 0.6,
+      "user_visible": false,
+      "current_layer": "api"
+    },
+    {
+      "change_id": "CHG-0157",
+      "domain": "business_rule",
+      "severity": "high",
+      "blast_radius": 3,
+      "flakiness": 0.7,
+      "user_visible": false,
+      "current_layer": "service"
+    },
+    {
+      "change_id": "CHG-0158",
+      "domain": "contract",
+      "severity": "medium",
+      "blast_radius": 4,
+      "flakiness": 0.8,
+      "user_visible": false,
+      "current_layer": "data"
+    },
+    {
+      "change_id": "CHG-0159",
+      "domain": "workflow",
+      "severity": "low",
+      "blast_radius": 5,
+      "flakiness": 0.9,
+      "user_visible": true,
+      "current_layer": null
+    },
+    {
+      "change_id": "CHG-0160",
+      "domain": "schema",
+      "severity": "critical",
+      "blast_radius": 1,
+      "flakiness": 0.0,
+      "user_visible": false,
+      "current_layer": "ui"
+    },
+    {
+      "change_id": "CHG-0161",
+      "domain": "business_rule",
+      "severity": "high",
+      "blast_radius": 2,
+      "flakiness": 0.1,
+      "user_visible": false,
+      "current_layer": "api"
+    },
+    {
+      "change_id": "CHG-0162",
+      "domain": "contract",
+      "severity": "medium",
+      "blast_radius": 3,
+      "flakiness": 0.2,
+      "user_visible": false,
+      "current_layer": "service"
+    },
+    {
+      "change_id": "CHG-0163",
+      "domain": "workflow",
+      "severity": "low",
+      "blast_radius": 4,
+      "flakiness": 0.3,
+      "user_visible": true,
+      "current_layer": "data"
+    },
+    {
+      "change_id": "CHG-0164",
+      "domain": "schema",
+      "severity": "critical",
+      "blast_radius": 5,
+      "flakiness": 0.4,
+      "user_visible": false,
+      "current_layer": null
+    },
+    {
+      "change_id": "CHG-0165",
+      "domain": "business_rule",
+      "severity": "high",
+      "blast_radius": 1,
+      "flakiness": 0.5,
+      "user_visible": false,
+      "current_layer": "ui"
+    },
+    {
+      "change_id": "CHG-0166",
+      "domain": "contract",
+      "severity": "medium",
+      "blast_radius": 2,
+      "flakiness": 0.6,
+      "user_visible": false,
+      "current_layer": "api"
+    },
+    {
+      "change_id": "CHG-0167",
+      "domain": "workflow",
+      "severity": "low",
+      "blast_radius": 3,
+      "flakiness": 0.7,
+      "user_visible": true,
+      "current_layer": "service"
+    },
+    {
+      "change_id": "CHG-0168",
+      "domain": "schema",
+      "severity": "critical",
+      "blast_radius": 4,
+      "flakiness": 0.8,
+      "user_visible": false,
+      "current_layer": "data"
+    },
+    {
+      "change_id": "CHG-0169",
+      "domain": "business_rule",
+      "severity": "high",
+      "blast_radius": 5,
+      "flakiness": 0.9,
+      "user_visible": false,
+      "current_layer": null
+    },
+    {
+      "change_id": "CHG-0170",
+      "domain": "contract",
+      "severity": "medium",
+      "blast_radius": 1,
+      "flakiness": 0.0,
+      "user_visible": false,
+      "current_layer": "ui"
+    },
+    {
+      "change_id": "CHG-0171",
+      "domain": "workflow",
+      "severity": "low",
+      "blast_radius": 2,
+      "flakiness": 0.1,
+      "user_visible": true,
+      "current_layer": "api"
+    },
+    {
+      "change_id": "CHG-0172",
+      "domain": "schema",
+      "severity": "critical",
+      "blast_radius": 3,
+      "flakiness": 0.2,
+      "user_visible": false,
+      "current_layer": "service"
+    },
+    {
+      "change_id": "CHG-0173",
+      "domain": "business_rule",
+      "severity": "high",
+      "blast_radius": 4,
+      "flakiness": 0.3,
+      "user_visible": false,
+      "current_layer": "data"
+    },
+    {
+      "change_id": "CHG-0174",
+      "domain": "contract",
+      "severity": "medium",
+      "blast_radius": 5,
+      "flakiness": 0.4,
+      "user_visible": false,
+      "current_layer": null
+    },
+    {
+      "change_id": "CHG-0175",
+      "domain": "workflow",
+      "severity": "low",
+      "blast_radius": 1,
+      "flakiness": 0.5,
+      "user_visible": true,
+      "current_layer": "ui"
+    },
+    {
+      "change_id": "CHG-0176",
+      "domain": "schema",
+      "severity": "critical",
+      "blast_radius": 2,
+      "flakiness": 0.6,
+      "user_visible": false,
+      "current_layer": "api"
+    },
+    {
+      "change_id": "CHG-0177",
+      "domain": "business_rule",
+      "severity": "high",
+      "blast_radius": 3,
+      "flakiness": 0.7,
+      "user_visible": false,
+      "current_layer": "service"
+    },
+    {
+      "change_id": "CHG-0178",
+      "domain": "contract",
+      "severity": "medium",
+      "blast_radius": 4,
+      "flakiness": 0.8,
+      "user_visible": false,
+      "current_layer": "data"
+    },
+    {
+      "change_id": "CHG-0179",
+      "domain": "workflow",
+      "severity": "low",
+      "blast_radius": 5,
+      "flakiness": 0.9,
+      "user_visible": true,
+      "current_layer": null
+    },
+    {
+      "change_id": "CHG-0180",
+      "domain": "schema",
+      "severity": "critical",
+      "blast_radius": 1,
+      "flakiness": 0.0,
+      "user_visible": false,
+      "current_layer": "ui"
+    },
+    {
+      "change_id": "CHG-0181",
+      "domain": "business_rule",
+      "severity": "high",
+      "blast_radius": 2,
+      "flakiness": 0.1,
+      "user_visible": false,
+      "current_layer": "api"
+    },
+    {
+      "change_id": "CHG-0182",
+      "domain": "contract",
+      "severity": "medium",
+      "blast_radius": 3,
+      "flakiness": 0.2,
+      "user_visible": false,
+      "current_layer": "service"
+    },
+    {
+      "change_id": "CHG-0183",
+      "domain": "workflow",
+      "severity": "low",
+      "blast_radius": 4,
+      "flakiness": 0.3,
+      "user_visible": true,
+      "current_layer": "data"
+    },
+    {
+      "change_id": "CHG-0184",
+      "domain": "schema",
+      "severity": "critical",
+      "blast_radius": 5,
+      "flakiness": 0.4,
+      "user_visible": false,
+      "current_layer": null
+    },
+    {
+      "change_id": "CHG-0185",
+      "domain": "business_rule",
+      "severity": "high",
+      "blast_radius": 1,
+      "flakiness": 0.5,
+      "user_visible": false,
+      "current_layer": "ui"
+    },
+    {
+      "change_id": "CHG-0186",
+      "domain": "contract",
+      "severity": "medium",
+      "blast_radius": 2,
+      "flakiness": 0.6,
+      "user_visible": false,
+      "current_layer": "api"
+    },
+    {
+      "change_id": "CHG-0187",
+      "domain": "workflow",
+      "severity": "low",
+      "blast_radius": 3,
+      "flakiness": 0.7,
+      "user_visible": true,
+      "current_layer": "service"
+    },
+    {
+      "change_id": "CHG-0188",
+      "domain": "schema",
+      "severity": "critical",
+      "blast_radius": 4,
+      "flakiness": 0.8,
+      "user_visible": false,
+      "current_layer": "data"
+    },
+    {
+      "change_id": "CHG-0189",
+      "domain": "business_rule",
+      "severity": "high",
+      "blast_radius": 5,
+      "flakiness": 0.9,
+      "user_visible": false,
+      "current_layer": null
+    },
+    {
+      "change_id": "CHG-0190",
+      "domain": "contract",
+      "severity": "medium",
+      "blast_radius": 1,
+      "flakiness": 0.0,
+      "user_visible": false,
+      "current_layer": "ui"
+    },
+    {
+      "change_id": "CHG-0191",
+      "domain": "workflow",
+      "severity": "low",
+      "blast_radius": 2,
+      "flakiness": 0.1,
+      "user_visible": true,
+      "current_layer": "api"
+    },
+    {
+      "change_id": "CHG-0192",
+      "domain": "schema",
+      "severity": "critical",
+      "blast_radius": 3,
+      "flakiness": 0.2,
+      "user_visible": false,
+      "current_layer": "service"
+    },
+    {
+      "change_id": "CHG-0193",
+      "domain": "business_rule",
+      "severity": "high",
+      "blast_radius": 4,
+      "flakiness": 0.3,
+      "user_visible": false,
+      "current_layer": "data"
+    },
+    {
+      "change_id": "CHG-0194",
+      "domain": "contract",
+      "severity": "medium",
+      "blast_radius": 5,
+      "flakiness": 0.4,
+      "user_visible": false,
+      "current_layer": null
+    },
+    {
+      "change_id": "CHG-0195",
+      "domain": "workflow",
+      "severity": "low",
+      "blast_radius": 1,
+      "flakiness": 0.5,
+      "user_visible": true,
+      "current_layer": "ui"
+    },
+    {
+      "change_id": "CHG-0196",
+      "domain": "schema",
+      "severity": "critical",
+      "blast_radius": 2,
+      "flakiness": 0.6,
+      "user_visible": false,
+      "current_layer": "api"
+    },
+    {
+      "change_id": "CHG-0197",
+      "domain": "business_rule",
+      "severity": "high",
+      "blast_radius": 3,
+      "flakiness": 0.7,
+      "user_visible": false,
+      "current_layer": "service"
+    },
+    {
+      "change_id": "CHG-0198",
+      "domain": "contract",
+      "severity": "medium",
+      "blast_radius": 4,
+      "flakiness": 0.8,
+      "user_visible": false,
+      "current_layer": "data"
+    },
+    {
+      "change_id": "CHG-0199",
+      "domain": "workflow",
+      "severity": "low",
+      "blast_radius": 5,
+      "flakiness": 0.9,
+      "user_visible": true,
+      "current_layer": null
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "corpus_version": "1.0",
+  "payload_count": 500,
+  "repairable_count": 450,
+  "non_mechanical_count": 50,
+  "before": {
+    "mean_score": 59.5,
+    "passed_count": 100,
+    "repairable_pass_rate_pct": 22.22
+  },
+  "after": {
+    "mean_score": 97.0,
+    "passed_count": 450,
+    "repairable_pass_rate_pct": 100.0,
+    "non_mechanical_preserved_pct": 100.0,
+    "avg_rounds": 1.7
+  },
+  "repair_performance": {
+    "total_ms": 53.58,
+    "throughput_records_per_sec": 9332.3,
+    "p50_ms": 0.0775,
+    "p95_ms": 0.2424
+  },
+  "layer_selector": {
+    "changes_count": 200,
+    "baseline_ui_seconds": 6000,
+    "layered_estimated_seconds": 1660,
+    "time_saved_seconds": 4340,
+    "time_saved_pct": 72.33,
+    "runtime_ms": 1.5514,
+    "layer_counts": {
+      "data": 50,
+      "service": 50,
+      "api": 70,
+      "ui": 30
+    }
+  }
+}

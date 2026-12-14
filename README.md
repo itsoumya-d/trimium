@@ -92,6 +92,36 @@ First prompt to give your agent:
 
 Measured with `python3 -m trimium.cli repair --input skills/trimium/fixtures/sample-payload.json` from a clean clone: before this skill, `0/5` steps had a runnable CLI (exit `1`); after, `1` command executes dry-run repair (`score 30 -> 100` in `0.106s`) and `--apply` enforces `--approve` before modifying files.
 
+## Benchmark
+
+Run the reproducible synthetic benchmark on the 500-payload + 200-change corpus (`bench/corpus.json`):
+
+```bash
+python3 bench/benchmark.py
+```
+
+Results are written to `results/benchmark_latest.json`.
+
+### Verify-and-Repair Quality & Throughput (500 Payloads: 450 Repairable, 50 Non-Mechanical)
+
+| Metric | Before Repair (`verify`) | After Repair (`repair`) |
+|---|---|---|
+| Mean rubric score (0–100) | 59.5 | 97.0 |
+| Payloads passing threshold (>= 80) | 100 / 500 | 450 / 500 |
+| Repairable pass rate | 22.22% (100 / 450) | 100.0% (450 / 450) |
+| Non-mechanical faults left untouched | — | 100.0% (50 / 50) |
+| Total batch runtime | — | 53.58 ms (`9,332.3` records/s) |
+| Per-record latency (`p50` / `p95`) | — | `0.0775 ms` / `0.2424 ms` |
+
+### Risk-Layered Test Selector (200 Code Changes)
+
+| Strategy | Estimated Suite Runtime | Time Saved | Distribution (`data` / `service` / `api` / `ui`) |
+|---|---|---|---|
+| Baseline UI-only | `6,000 s` | `0 s` | `0 / 0 / 0 / 200` |
+| `select_test_layers` | `1,660 s` | `4,340 s` (`72.33%`) | `50 / 50 / 70 / 30` |
+
+**Limits:** Benchmark timings come from synthetic in-memory JSON records (`bench/corpus.json`) on a single machine (`1.55 ms` selector runtime, `53.58 ms` repair batch) and do not measure disk-bound JSONL ledger flushing at scale or network I/O.
+
 ## Running Tests
 
 ```bash
